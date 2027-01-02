@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Handleiding voor AnodizedOS</title>
+<meta name="description" content="Van een lege usb-stick tot een werkende Power Mac G5 met AnodizedOS, en wat je zelf kunt doen als er iets misgaat.">
+<link rel="canonical" href="https://anodizedos.github.io/nl/guide/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anodizedos.github.io/nl/guide/"><meta property="og:locale" content="nl_NL"><meta property="og:image" content="https://anodizedos.github.io/img/deel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Handleiding voor AnodizedOS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Handleiding voor AnodizedOS"><meta property="og:description" content="Van een lege usb-stick tot een werkende Power Mac G5 met AnodizedOS, en wat je zelf kunt doen als er iets misgaat.">
+<link rel="icon" href="../../img/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anodizedos.github.io/guide/"><link rel="alternate" hreflang="nl" href="https://anodizedos.github.io/nl/guide/"><link rel="alternate" hreflang="de" href="https://anodizedos.github.io/de/guide/"><link rel="alternate" hreflang="fr" href="https://anodizedos.github.io/fr/guide/"><link rel="alternate" hreflang="es" href="https://anodizedos.github.io/es/guide/"><link rel="alternate" hreflang="ja" href="https://anodizedos.github.io/ja/guide/"><link rel="alternate" hreflang="x-default" href="https://anodizedos.github.io/guide/">
+<link rel="preload" href="../../fonts/special-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var s;try{s=localStorage.getItem('look')}catch(e){}d.dataset.look=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="../../stijl.css?acce5f85">
+</head>
+<body>
+<a class="sla-over" href="#inhoud">Direct naar de tekst</a>
+<header class="balk">
+  <a class="merk" href="../#top" aria-label="AnodizedOS"><svg viewBox="36 40 184 176" aria-hidden="true"><path fill-rule="evenodd" d="M109 46H147L215 210H169L128 108L87 210H41z"/><path d="M140.9 140L155.4 176H120z"/></svg><span>AnodizedOS</span></a>
+  <nav id="pagina" aria-label="Voorpagina"><a href="../#desktop">Bureaublad</a><a href="../#mac">Jouw Mac</a><a href="../#install">Installeren</a><a href="../#about">Over</a><a href="./" aria-current="page">Handleiding</a><a href="../whats-new/">Wat is er nieuw</a><a class="buiten" href="https://github.com/firehawk-86/anodizedos">GitHub</a></nav>
+  <div class="rechts">
+    <label class="taal"><span class="alleen-voorlezen">Taal</span><select id="taal"><option value="en" lang="en">English</option><option value="nl" lang="nl" selected>Nederlands</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ja" lang="ja">日本語</option></select></label>
+    <button class="maan" id="look" type="button" aria-label="Licht of donker" title="Licht of donker"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor"/></svg></button>
+    <button class="maan menu" id="menu" type="button" aria-label="Voorpagina" aria-expanded="false" aria-controls="pagina"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 6.5h15M2.5 13.5h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="inhoud" class="nieuws gids">
+<div class="kop"><h1>Je eerste keer met AnodizedOS</h1><p class="intro">Voor mensen die hun Mac kennen, maar Linux niet. Van een lege usb-stick tot een werkende G5, en wat je zelf kunt doen als er iets misgaat.</p></div>
+<div class="boek">
+<nav class="hoofdstukken" aria-label="Hoofdstukken"><details open><summary>Hoofdstukken</summary><p>Beginnen</p><ol><li><a href="#voordat-je-begint">Voordat je begint</a></li><li><a href="#de-usb-stick-maken">De usb-stick maken</a></li><li><a href="#de-g5-starten-vanaf-de-stick">De G5 starten vanaf de stick</a></li><li><a href="#eerst-proberen">Eerst proberen</a></li><li><a href="#installeren">Installeren</a></li><li><a href="#de-eerste-tien-minuten">De eerste tien minuten</a></li></ol><p>Gebruiken, en als er iets misgaat</p><ol><li><a href="#de-weg-vinden">De weg vinden</a></li><li><a href="#toetsen">Toetsen</a></li><li><a href="#programmas-en-updates">Programma's en updates</a></li><li><a href="#bestanden-schijven-en-servers">Bestanden, schijven en servers</a></li><li><a href="#twee-harde-schijven">Twee harde schijven</a></li><li><a href="#een-videokaart-die-voor-een-pc-is-gemaakt">Een videokaart die voor een pc is gemaakt</a></li><li><a href="#films-en-youtube">Films en YouTube</a></li><li><a href="#muziek-fotos-kantoor-en-mail">Muziek, foto's, kantoor en mail</a></li><li><a href="#reservekopie">Reservekopie</a></li><li><a href="#beheer-op-afstand">Beheer op afstand</a></li><li><a href="#firewall">Firewall</a></li><li><a href="#de-terminal">De Terminal</a></li><li><a href="#als-er-iets-misgaat">Als er iets misgaat</a></li><li><a href="#hulp-vragen">Hulp vragen</a></li><li><a href="#wat-niet-werkt">Wat niet werkt</a></li></ol></details></nav>
+<script>if(matchMedia('(max-width:860px)').matches)document.querySelector('.hoofdstukken details').open=false</script>
+<div class="gidstekst">
+<section id="voordat-je-begint"><h2><a href="#voordat-je-begint">Voordat je begint</a></h2>
+<ul><li>
+<p><b>Een Mac met een G5-processor.</b> Een G4, iBook of PowerBook werkt niet. Welke modellen en videokaarten zijn geprobeerd, staat in <a href="https://github.com/firehawk-86/anodizedos/blob/main/MODELS.md">deze lijst</a>.</p>
+</li><li>
+<p><b>2 GB geheugen.</b> 4 GB of meer is beter.</p>
+</li><li>
+<p><b>Een harde schijf of ssd van minstens 14 GB die gewist mag worden.</b> AnodizedOS neemt de hele schijf.</p>
+</li><li>
+<p><b>Een usb-stick van 4 GB of meer</b> die gewist mag worden, en een andere computer om hem op te maken.</p>
+</li><li>
+<p><b>Een kopie van de bestanden die je wilt houden.</b> Installeren kun je niet terugdraaien.</p>
+</li></ul>
+<p>Heb je twee harde schijven in je Mac? Lees dan eerst <a href="#twee-harde-schijven">Twee harde schijven</a>.</p>
+</section>
+<section id="de-usb-stick-maken"><h2><a href="#de-usb-stick-maken">De usb-stick maken</a></h2>
+<ol><li>
+<p>Download het bestand dat eindigt op <code>-usb.img</code> van <a href="https://github.com/firehawk-86/anodizedos/releases">Releases</a>.</p>
+</li><li>
+<p>Open <a href="https://etcher.balena.io/">balenaEtcher</a> of Raspberry Pi Imager, kies het bestand, kies de stick en schrijf. Kijk twee keer naar de naam van de stick: alles wat erop staat wordt gewist.</p>
+</li><li>
+<p>Je computer zegt daarna misschien dat hij de stick niet kan lezen. Dat is normaal. Laat hem de stick niet formatteren.</p>
+</li></ol>
+<p>Je kunt ook het bestand dat eindigt op <code>.iso</code> op een dvd branden. Starten vanaf een dvd is makkelijker, maar trager.</p>
+</section>
+<section id="de-g5-starten-vanaf-de-stick"><h2><a href="#de-g5-starten-vanaf-de-stick">De G5 starten vanaf de stick</a></h2>
+<ol><li>
+<p>Steek de stick in de G5 terwijl die uit staat.</p>
+</li><li>
+<p>Druk op de aan-knop en houd meteen <b>Cmd + Option + O + F</b> ingedrukt, tot je een wit scherm met tekst ziet. Dit is Open Firmware, het deel van de Mac dat alles opstart.</p>
+</li><li>
+<p>Typ deze regel en druk op Return:</p>
+<pre class="code" tabindex="0">boot ud:2,\\:tbxi</pre>
+<p>Er staan twee backslashes in, en er komt geen spatie na de komma.</p>
+</li><li>
+<p>Wacht. De Mac leest een stick op dit moment langzaam, dus het kan een paar minuten duren voordat je onze A ziet.</p>
+</li><li>
+<p>Er verschijnt een menu. <b>Try or install AnodizedOS</b> start vanzelf.</p>
+</li></ol>
+<p><b>Met een dvd:</b> houd <b>Option (⌥)</b> ingedrukt terwijl de Mac start, en kies de schijf met onze A erop. Gebeurt er niets, zoals op een G5 uit 2003? Houd dan bij het starten <b>C</b> ingedrukt.</p>
+<p><b>Geen Amerikaans toetsenbord?</b> Open Firmware leest elk toetsenbord als een Amerikaans, dus sommige toetsen geven een ander teken dan erop staat:</p>
+<ul><li>
+<p><code>:</code> is Shift met de toets rechts van de L. Op een Duits toetsenbord is dat de Ö.</p>
+</li><li>
+<p><code>\</code> zit op de toets naast Return. Op een Duits toetsenbord is dat #.</p>
+</li><li>
+<p>Geeft geen enkele toets een <code>\</code>? Dan doet deze regel hetzelfde zonder dat teken. Hij komt uit de <a href="https://netbsd.org/ports/macppc/faq.html">handleiding van NetBSD</a>; zelf heb ik hem niet nodig gehad.</p>
+<pre class="code" tabindex="0">&quot; boot ud:2,&quot;(5C5C):tbxi&quot; evaluate</pre>
+<p>De spatie na de eerste <code>&quot;</code> hoort erbij. <code>&quot;</code> is Shift met de tweede toets rechts van de L, <code>(</code> is Shift 9 en <code>)</code> is Shift 0.</p>
+</li></ul>
+<p><b>Iets verkeerd getypt?</b> Typ de regel opnieuw. Wil je weg uit Open Firmware, typ dan <code>mac-boot</code> en druk op Return: de Mac start dan zoals altijd.</p>
+</section>
+<section id="eerst-proberen"><h2><a href="#eerst-proberen">Eerst proberen</a></h2>
+<p>Kies je taal en daarna <b>AnodizedOS proberen</b>. Er verandert niets op je Mac. Kijk hiernaar voordat je installeert:</p>
+<ul><li>
+<p>Kloppen de kleuren, en staat het beeld stil?</p>
+</li><li>
+<p>Hoor je geluid? Klik op de luidspreker in de balk om te kiezen tussen luidsprekers, koptelefoon en lijnuitgang.</p>
+</li><li>
+<p>Werkt het internet? Een netwerkkabel werkt meteen. Voor AirPort is eerst één stap nodig, zie "Geen internet" bij <a href="#als-er-iets-misgaat">Als er iets misgaat</a>.</p>
+</li><li>
+<p>Open <b>Over deze Mac</b> in het A-menu. Daar staan je model, je videokaart en of 3D aan staat.</p>
+</li></ul>
+<p>Vanaf een stick is alles trager dan vanaf een schijf.</p>
+</section>
+<section id="installeren"><h2><a href="#installeren">Installeren</a></h2>
+<p>Dubbelklik op <b>AnodizedOS installeren</b> op het bureaublad, of kies het bij het starten.</p>
+<ol><li>
+<p><b>Taal.</b></p>
+</li><li>
+<p><b>De schijf.</b> Je ziet elke schijf die groot genoeg is. Kijk goed naar de grootte en de naam.</p>
+</li><li>
+<p><b>Deze schijf wissen?</b> Het venster vertelt wat je kwijtraakt. Dit is het laatste moment om terug te gaan. Het kopiëren begint meteen daarna.</p>
+</li><li>
+<p><b>Toetsenbord en tijdzone.</b> Er is een veld om je toetsen te proberen.</p>
+</li><li>
+<p><b>Licht of donker.</b> Je kunt het later veranderen.</p>
+</li><li>
+<p><b>Je account.</b> Kies een wachtwoord dat je onthoudt: je hebt het ook nodig om programma's te installeren. De naam is later lastig te veranderen, dus kijk hem na op typefouten.</p>
+</li></ol>
+<p>Op mijn G5 met een ssd duurt het ongeveer twee minuten. Met een oude harde schijf duurt het langer. Is het klaar, herstart dan en haal de stick eruit zodra het scherm zwart wordt.</p>
+</section>
+<section id="de-eerste-tien-minuten"><h2><a href="#de-eerste-tien-minuten">De eerste tien minuten</a></h2>
+<ol><li>
+<p><b>Eerste stappen</b> opent vanzelf: je uiterlijk, de balk, het weer, de schermbeveiliging, AirPort en reservekopieën. Je vindt het terug in het A-menu.</p>
+</li><li>
+<p><b>Programma's en updates</b>, ook in het A-menu, zoekt, installeert en vernieuwt programma's. Een pijltje in de balk laat zien dat er iets nieuws klaarstaat. Er wordt niets geïnstalleerd voordat jij het zegt.</p>
+</li><li>
+<p><b>YouTube</b> speelt het best in <b>Cathode</b>, ons eigen programma. De website zelf is zwaar voor een G5.</p>
+</li><li>
+<p><b>Back In Time</b> maakt reservekopieën. Stel het in voordat je het nodig hebt.</p>
+</li></ol>
+<p>Alles hieronder staat ook in <b>Help</b> in het A-menu. Dat werkt ook zonder internet.</p>
+</section>
+<section id="de-weg-vinden"><h2><a href="#de-weg-vinden">De weg vinden</a></h2>
+<ul><li>
+<p>De <b>A</b> linksboven is het menu van je Mac: instellingen, updates, vergrendelen, herstarten en uitzetten.</p>
+</li><li>
+<p>In het dock onderaan staan je programma's. Het schuift weg als een venster het raakt. Ga met de muis naar de onderrand om het terug te halen.</p>
+</li><li>
+<p>Zoeken doe je met het vergrootglas in de balk: typ de eerste letters van een programma.</p>
+</li><li>
+<p>De halve cirkel in de balk wisselt tussen licht en donker. Bij <b>Uiterlijk</b> kun je dat ook door de klok laten doen. Een andere achtergrond kies je daar ook; die komt ook op het inlogscherm. Licht en donker hebben elk hun eigen.</p>
+</li><li>
+<p>Dubbelklik op een leeg stuk van de balk om de achtergrond ervan te wisselen.</p>
+</li><li>
+<p>Meters, het weer en de schermbeveiliging vind je bij <b>Eerste stappen</b>.</p>
+</li></ul>
+</section>
+<section id="toetsen"><h2><a href="#toetsen">Toetsen</a></h2>
+<p>⌘ C kopieert en ⌘ V plakt, zoals op elke Mac. Op een toetsenbord voor Windows doen de Windows-toets en Ctrl allebei wat ⌘ doet, en Alt is ⌥.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Toetsen</th><th scope="col">Wat ze doen</th></tr></thead><tbody><tr><td>⌘ spatie</td><td>Zoeken</td></tr><tr><td>F4</td><td>Alle programma's</td></tr><tr><td>F3</td><td>Bureaublad tonen</td></tr><tr><td>⌥ Tab</td><td>Volgend venster</td></tr><tr><td>⌥ F4</td><td>Venster sluiten</td></tr><tr><td>F13</td><td>Foto van het scherm: sleep over een stuk, of klik op een venster</td></tr><tr><td>⌘ ⇧ 4</td><td>Hetzelfde, voor een toetsenbord zonder F13</td></tr><tr><td>⌘ ⇧ 3</td><td>Foto van het hele scherm, meteen</td></tr><tr><td>⌘ ⌥ L</td><td>Scherm vergrendelen</td></tr><tr><td>⌘ ⌥ Esc</td><td>Forceer stop: klik op het venster dat hangt</td></tr><tr><td>⌘ ⌥ T</td><td>Terminal</td></tr><tr><td>⌘ ⌥ ← →</td><td>Ander bureaublad</td></tr></tbody></table></div>
+<p>Een foto van het scherm staat in <b>Afbeeldingen</b> en ook op het klembord: plak hem meteen met ⌘ V.</p>
+</section>
+<section id="programmas-en-updates"><h2><a href="#programmas-en-updates">Programma's en updates</a></h2>
+<p>Met <b>Programma's en updates</b> zoek, installeer en verwijder je programma's.</p>
+<p>Eén keer per dag kijkt je Mac of er iets nieuws is. Is dat zo, dan verschijnt er een pijltje in de balk. Er wordt niets geïnstalleerd zonder dat jij het zegt, en instellingen die je zelf hebt veranderd blijven zo.</p>
+</section>
+<section id="bestanden-schijven-en-servers"><h2><a href="#bestanden-schijven-en-servers">Bestanden, schijven en servers</a></h2>
+<ul><li>
+<p>Een USB-stick of schijf verschijnt op het bureaublad. Werp hem daar uit voordat je hem eruit trekt.</p>
+</li><li>
+<p>Schijven met Mac OS X kun je lezen. Schrijven kan meestal niet: Mac OS X houdt een logboek bij waar Linux van afblijft.</p>
+</li><li>
+<p>Kies voor een NAS of andere computer <b>Verbind met server</b>. Dat vindt gedeelde mappen via NFS en SMB, en kan ze bij elke start opnieuw verbinden.</p>
+</li></ul>
+</section>
+<section id="twee-harde-schijven"><h2><a href="#twee-harde-schijven">Twee harde schijven</a></h2>
+<p>Je kunt Mac OS X op de ene harde schijf houden en AnodizedOS op de andere zetten, in het bovenste of het onderste vak.</p>
+<ul><li>
+<p>Houd Option (⌥) ingedrukt tijdens het starten om een schijf te kiezen.</p>
+</li><li>
+<p>Zet je de schijf in het andere vak, dan zie je misschien even een mapje. De Mac kijkt eerst in het oude vak en gaat daarna verder.</p>
+</li></ul>
+<p>Heb je AnodizedOS geïnstalleerd vóór versie 1.1.32, en start het niet vanaf het onderste vak? Start het dan één keer met de hand. Houd ⌘ ⌥ O F ingedrukt tijdens het starten. Typ in het witte scherm deze twee regels, elk met Return erna:</p>
+<pre class="code" tabindex="0">load sd1:2,\System\Library\CoreServices\grub.elf
+go</pre>
+<p>Vernieuw daarna de opstartbestanden in <b>Terminal</b>. Vanaf dan start het vanzelf:</p>
+<pre class="code" tabindex="0">sudo anodizedos-opstart again</pre>
+</section>
+<section id="een-videokaart-die-voor-een-pc-is-gemaakt"><h2><a href="#een-videokaart-die-voor-een-pc-is-gemaakt">Een videokaart die voor een pc is gemaakt</a></h2>
+<p>AnodizedOS kent de <b>Radeon HD 5770</b>, ook als die voor een pc is gemaakt. Alleen een G5 van eind 2005 (Dual-Core of Quad) heeft er een slot voor.</p>
+<ol><li>
+<p>Laat de eigen videokaart van de Mac zitten en zet de nieuwe kaart ernaast.</p>
+</li><li>
+<p>Start de Mac en open <b>Videokaart</b> in het menu. Onder "Starten met alleen deze kaart" staat of de Mac daar klaar voor is. Zo niet, kies dan <b>Bereid voor</b>.</p>
+</li><li>
+<p>Haal pas daarna de eigen kaart van de Mac eruit. Anders blijft de Mac bij het starten hangen: geen beeld, en de ventilatoren gaan hard blazen. Zet de Mac-kaart terug en hij start weer.</p>
+</li></ol>
+<p>Met alleen een pc-kaart zie je het startmenu niet. Het beeld komt als AnodizedOS start.</p>
+</section>
+<section id="films-en-youtube"><h2><a href="#films-en-youtube">Films en YouTube</a></h2>
+<ul><li>
+<p><b>Cathode</b> is ons eigen programma voor YouTube: zoeken, kanalen volgen en kijken in één venster.</p>
+</li><li>
+<p>Films van je schijf spelen het best in <b>mpv</b>, tot en met 1080p. <b>VLC</b> kan het ook en heeft menu's en knoppen.</p>
+</li><li>
+<p>YouTube in de browser is zwaar voor een G5: 480p is het hoogste wat lukt. Klik op de knop links van de ster in de adresbalk, dan speelt dezelfde film in mpv.</p>
+</li></ul>
+</section>
+<section id="muziek-fotos-kantoor-en-mail"><h2><a href="#muziek-fotos-kantoor-en-mail">Muziek, foto's, kantoor en mail</a></h2>
+<ul><li>
+<p><b>Gapless</b> speelt de muziek uit je map Muziek. In de instellingen ervan kun je een andere map kiezen.</p>
+</li><li>
+<p><b>Ristretto</b> toont foto's, <b>GIMP</b> bewerkt ze.</p>
+</li><li>
+<p><b>LibreOffice</b> opent en bewaart bestanden van Word, Excel en PowerPoint.</p>
+</li><li>
+<p><b>Claws Mail</b> is er voor mail. Het vraagt om de servers van je mailaanbieder.</p>
+</li></ul>
+</section>
+<section id="reservekopie"><h2><a href="#reservekopie">Reservekopie</a></h2>
+<p>Back In Time kopieert je bestanden naar een andere schijf of een server, en kan dat elke dag vanzelf doen. Je opent het vanuit <b>Eerste stappen</b>. Stel het in voordat je het nodig hebt.</p>
+</section>
+<section id="beheer-op-afstand"><h2><a href="#beheer-op-afstand">Beheer op afstand</a></h2>
+<p>Inloggen op afstand (SSH) staat uit, tenzij je het bij het installeren hebt aangevinkt. Aan- en uitzetten doe je in <b>Eerste stappen</b>. Daar staat dan ook wat je op de andere computer intypt.</p>
+<p>Start je van de stick, dan staat er een wachtwoord bij dat tot de volgende start geldt. Iedereen op je netwerk kan dan proberen in te loggen, dus kies een goed wachtwoord.</p>
+</section>
+<section id="firewall"><h2><a href="#firewall">Firewall</a></h2>
+<p>De <b>Firewall</b> houdt verbindingen tegen waar je niet om hebt gevraagd. In een nieuwe installatie staat hij aan. Is je systeem bijgewerkt van voor 1.1.30, dan staat hij uit tot je hem aanzet.</p>
+<p>Inloggen op afstand, Tailscale en het zoeken van printers en andere computers blijven werken. In hetzelfde venster staat hoe je een eigen programma doorlaat.</p>
+</section>
+<section id="de-terminal"><h2><a href="#de-terminal">De Terminal</a></h2>
+<p>Je kunt je Mac gebruiken zonder ooit de <b>Terminal</b> te openen. Hij is handig als iets niet werkt, want daar vertellen programma's meer dan in een venster.</p>
+<p>Open hem met ⌘ ⌥ T, typ een regel en druk op Return.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Typ</th><th scope="col">Wat je ziet</th></tr></thead><tbody><tr><td><code>ls</code></td><td>de bestanden in deze map</td></tr><tr><td><code>cd Documenten</code></td><td>niets: hij gaat naar de map Documenten. Alleen <code>cd</code> brengt je terug</td></tr><tr><td><code>df -h /</code></td><td>hoe vol je schijf is</td></tr><tr><td><code>lsblk</code></td><td>alle schijven en hun delen</td></tr><tr><td><code>ip -br address</code></td><td>je netwerk, en je adres daarin</td></tr><tr><td><code>btop</code></td><td>welk programma de Mac bezighoudt. Druk op Q om te stoppen</td></tr><tr><td><code>fastfetch</code></td><td>een overzicht van je Mac</td></tr></tbody></table></div>
+<ul><li>
+<p><code>sudo</code> voor een regel betekent: doe dit als beheerder. Er wordt om je wachtwoord gevraagd. Tijdens het typen zie je niets, ook geen puntjes. Dat hoort zo.</p>
+</li><li>
+<p>Ctrl C stopt iets. Met Q verlaat je een lange tekst.</p>
+</li><li>
+<p>Plak geen regel met <code>sudo</code> die je niet begrijpt. De beheerder kan ook een schijf wissen. Vraag het eerst.</p>
+</li></ul>
+<p>Een goed boek om meer te leren is <a href="https://linuxcommand.org/tlcl.php">The Linux Command Line</a> van William Shotts, in het Engels.</p>
+</section>
+<section id="als-er-iets-misgaat"><h2><a href="#als-er-iets-misgaat">Als er iets misgaat</a></h2>
+<p>Start één keer opnieuw, en schrijf op wat je vlak daarvoor deed. Dat helpt vaker dan al het andere.</p>
+<h3 id="het-scherm-blijft-zwart-of-ziet-er-vreemd-uit">Het scherm blijft zwart of ziet er vreemd uit</h3>
+<p>Herstart en houd na de opstarttoon de pijl omlaag ingedrukt. Het opstartmenu blijft dan staan, in plaats van na één seconde door te gaan. Kies <b>Safe graphics, if the screen stays black</b>. Dat is traag, maar je kunt werken.</p>
+<h3 id="een-map-met-een-vraagteken">Een map met een vraagteken</h3>
+<p>De Mac weet niet van welke schijf hij moet starten, bijvoorbeeld nadat je het PRAM hebt gewist. Houd bij het starten Option (⌥) ingedrukt en kies AnodizedOS. Gebeurt er dan niets, zoals op een G5 uit 2003? Start dan van onze dvd (houd C ingedrukt), kies <b>AnodizedOS proberen</b> en plak deze regel in de <b>Terminal</b>. Hij is voor een schijf in het bovenste vak. Start daarna opnieuw op:</p>
+<pre class="code" tabindex="0">sudo nvsetenv boot-device &#x27;hd:2,\System\Library\CoreServices\grub.elf&#x27;</pre>
+<h3 id="hij-start-niet-na-een-update">Hij start niet na een update</h3>
+<p>Kies in hetzelfde menu <b>Previous kernel, if the new one does not start</b>. Die regel staat er zodra de kernel een keer is bijgewerkt.</p>
+<h3 id="3d-staat-uit">3D staat uit</h3>
+<p>Open <b>Videokaart</b>. Daar staat wat er mis is en wat je kunt doen.</p>
+<h3 id="geen-internet">Geen internet</h3>
+<p>Met een kabel: probeer een andere kabel en herstart je router. Met AirPort: de kaart heeft een bestand van Broadcom nodig dat wij niet mogen meeleveren. Sluit één keer een netwerkkabel aan, open <b>Eerste stappen</b> en klik bij AirPort op Ophalen.</p>
+<h3 id="geen-geluid">Geen geluid</h3>
+<p>Klik op de luidspreker in de balk en kies een andere uitgang.</p>
+<h3 id="een-programma-hangt">Een programma hangt</h3>
+<p>Druk op ⌘ ⌥ Esc en klik op het venster. Het sluit meteen, dus wat je niet had bewaard is weg.</p>
+<h3 id="zelf-de-reden-zoeken">Zelf de reden zoeken</h3>
+<p>Typ een van deze regels in de <b>Terminal</b>:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Typ</th><th scope="col">Wat je ziet</th></tr></thead><tbody><tr><td><code>sudo dmesg | tail -50</code></td><td>de laatste meldingen van de kernel: schijven, USB, de videokaart</td></tr><tr><td><code>sudo journalctl -b -p err</code></td><td>de fouten sinds de Mac is gestart</td></tr><tr><td><code>sudo journalctl -b -1 -p err</code></td><td>de fouten van de keer daarvoor, als je moest herstarten</td></tr><tr><td><code>systemctl --failed</code></td><td>delen van het systeem die niet zijn gestart. "0 loaded units" is goed</td></tr></tbody></table></div>
+<p>Niet elke rode regel is een probleem. Zoek er een van het moment waarop het misging, en zet die regel bij je vraag.</p>
+</section>
+<section id="hulp-vragen"><h2><a href="#hulp-vragen">Hulp vragen</a></h2>
+<p>Vertel welke Mac en welke videokaart je hebt, wat je deed, wat je zag, en of het elke keer gebeurt. Een foto van het scherm is prima.</p>
+<ul><li>
+<p>Open <b>Over deze Mac</b> en klik op Samenvatting kopiëren. Je krijgt een korte tekst over je Mac, zonder serienummers of namen, om bij je vraag te plakken.</p>
+</li><li>
+<p>Stel je vraag in <a href="https://forums.macrumors.com/threads/2497474/">het onderwerp op MacRumors</a>, <a href="https://github.com/firehawk-86/anodizedos/issues">op GitHub</a>.</p>
+</li><li>
+<p>Vraagt iemand om meer? <b>Rapport maken</b> zet de logboeken en de gegevens van je Mac in één bestand in je persoonlijke map. Serienummers en namen zijn eruit gehaald, maar lees het door voordat je het deelt.</p>
+</li></ul>
+</section>
+<section id="wat-niet-werkt"><h2><a href="#wat-niet-werkt">Wat niet werkt</a></h2>
+<ul><li>
+<p>De gewone sluimerstand, waarbij de Mac zachtjes aan blijft. Wel is er de slaapstand: die bewaart alles wat openstaat op de schijf en zet de Mac helemaal uit. Druk op de aan-knop en je gaat verder waar je was. Zet hem aan in <b>Eerste stappen</b>, daarna staat hij in het A-menu. Hij is nieuw en op één Mac getest, dus bewaar de eerste keer eerst je werk.</p>
+</li><li>
+<p>Netflix en Spotify in de browser, en andere sites met kopieerbeveiliging. Er is geen officiële module voor deze processor.</p>
+</li><li>
+<p>AirPort, tot je één keer het bestand ervoor hebt opgehaald. Zie "Geen internet" bij <a href="#als-er-iets-misgaat">Als er iets misgaat</a>.</p>
+</li></ul></section>
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="onder">
+    <ul><li><a href="https://github.com/firehawk-86/anodizedos">Broncode</a></li><li><a href="../guide/">Handleiding</a></li><li><a href="../whats-new/">Alle versies</a></li><li><a href="https://github.com/firehawk-86/anodizedos/issues">Probleem melden</a></li><li><a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">Topic op MacRumors</a></li><li><a href="https://www.youtube.com/@AnodizedOS">YouTube</a></li></ul>
+    <p>Gebouwd op <a href="https://www.ports.debian.org/">Debian Ports</a> voor 64-bits PowerPC, met Xfce als bureaublad. Met dank aan runlevel5/firefox-ppc64, Olsro/powervlc, het project G4 Linux en Vince Liuice. Onze scripts zijn MIT, de wijzigingen aan de kernel GPL-2.0, die aan de browser MPL-2.0.</p>
+    <p>Foto van de open G5: Bernie Kohl, CC0; de geanodiseerde kleuren zijn van ons. De pagina in de browser is <a href="https://en.wikipedia.org/wiki/Power_Mac_G5">Power Mac G5</a> op Wikipedia, CC BY-SA 4.0. Lettertype: Special Gothic, OFL.</p>
+    <p>AnodizedOS is niet gemaakt of goedgekeurd door Apple, Mozilla, Debian, AMD, NVIDIA, Anthropic, Tailscale, id Software of Wikipedia. Power Mac is een merk van Apple, Firefox van Mozilla, Debian van Software in the Public Interest, Inc.</p>
+  </div>
+</footer>
+<script>window.T={};window.R="../../";window.L="nl";window.B="guide/"</script>
+<script src="../../pagina.js?acce5f85"></script>
+</body>
+</html>

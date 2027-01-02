@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anodizedos.github.io/sitemap.xml

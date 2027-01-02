@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AnodizedOS：Power Mac G5で使う、今のデスクトップ</title>
+<meta name="description" content="Debian LinuxをベースにしたPower Mac G5用のデスクトップシステム。最新のブラウザ、Radeon X1900での3D表示、質問にひとつずつ答えるだけのインストーラーを備えています。">
+<link rel="canonical" href="https://anodizedos.github.io/ja/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anodizedos.github.io/ja/"><meta property="og:locale" content="ja_JP"><meta property="og:image" content="https://anodizedos.github.io/img/deel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AnodizedOS：Power Mac G5で使う、今のデスクトップ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="AnodizedOS：Power Mac G5で使う、今のデスクトップ"><meta property="og:description" content="Debian LinuxをベースにしたPower Mac G5用のデスクトップシステム。最新のブラウザ、Radeon X1900での3D表示、質問にひとつずつ答えるだけのインストーラーを備えています。">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anodizedos.github.io/"><link rel="alternate" hreflang="nl" href="https://anodizedos.github.io/nl/"><link rel="alternate" hreflang="de" href="https://anodizedos.github.io/de/"><link rel="alternate" hreflang="fr" href="https://anodizedos.github.io/fr/"><link rel="alternate" hreflang="es" href="https://anodizedos.github.io/es/"><link rel="alternate" hreflang="ja" href="https://anodizedos.github.io/ja/"><link rel="alternate" hreflang="x-default" href="https://anodizedos.github.io/">
+<link rel="preload" href="../fonts/special-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var s;try{s=localStorage.getItem('look')}catch(e){}d.dataset.look=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="../stijl.css?acce5f85">
+</head>
+<body>
+<a class="sla-over" href="#inhoud">本文へ移動</a>
+<header class="balk">
+  <a class="merk" href="#top" aria-label="AnodizedOS"><svg viewBox="36 40 184 176" aria-hidden="true"><path fill-rule="evenodd" d="M109 46H147L215 210H169L128 108L87 210H41z"/><path d="M140.9 140L155.4 176H120z"/></svg><span>AnodizedOS</span></a>
+  <nav id="pagina" aria-label="このページの内容"><a href="#desktop">デスクトップ</a><a href="#mac">対応機種</a><a href="#install">インストール</a><a href="#about">このOSについて</a><a href="guide/">ガイド</a><a href="whats-new/">更新情報</a><a class="buiten" href="https://github.com/firehawk-86/anodizedos">GitHub</a></nav>
+  <div class="rechts">
+    <label class="taal"><span class="alleen-voorlezen">言語</span><select id="taal"><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ja" lang="ja" selected>日本語</option></select></label>
+    <button class="maan" id="look" type="button" aria-label="ライト／ダーク" title="ライト／ダーク"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor"/></svg></button>
+    <button class="maan menu" id="menu" type="button" aria-label="このページの内容" aria-expanded="false" aria-controls="pagina"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 6.5h15M2.5 13.5h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="inhoud">
+<section class="kast" id="top">
+  <div class="toneel" data-stop="start">
+    <div class="machine" role="img" aria-label="側面を開けた2005年後期のPower Mac G5を真横から見た写真。プロセッサを覆う金属カバーがアルマイトの色になっている。">
+      <img class="foto" src="../img/g5/open-1280.webp" srcset="../img/g5/open-1280.webp 1280w, ../img/g5/open-2400.webp 2400w" sizes="(max-width: 860px) 160vw, 110vw" width="1280" height="1532" alt="" fetchpriority="high">
+      <img class="laag" data-laag="cpu-red" data-src="../img/g5/cpu-red.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-copper" data-src="../img/g5/cpu-copper.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-gold" data-src="../img/g5/cpu-gold.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-green" data-src="../img/g5/cpu-green.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-teal" data-src="../img/g5/cpu-teal.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-blue" data-src="../img/g5/cpu-blue.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-violet" data-src="../img/g5/cpu-violet.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="gpu" data-src="../img/g5/gpu.webp" alt="" style="left:61.7799%;top:37.4256%;width:22.7184%;height:5.0297%"><img class="laag" data-laag="fan" data-src="../img/g5/fan.webp" alt="" style="left:12.0065%;top:31.9362%;width:10.2265%;height:14.0887%"><img class="laag" data-laag="disk" data-src="../img/g5/disk.webp" alt="" style="left:9.1586%;top:22.1201%;width:37.6375%;height:7.139%">
+    </div>
+  </div>
+  <div class="verhaal">
+    <article class="opening" data-stop="start">
+      <h1>Power Mac G5に、今のデスクトップを</h1>
+      <p class="intro">AnodizedOSはDebian LinuxをベースにしたOSです。2005年のMacで、最新のブラウザ、Radeon X1900での3D表示、1080pの動画再生が使えるようになります。</p>
+      <p class="knoppen"><a class="knop" href="#install">バージョン1.1.33を入手</a><a class="tekstlink" href="#mac">私のMacで動く？</a></p>
+      <fieldset class="stalen"><legend>アルマイトの色を選ぶ</legend><div><button type="button" class="staal" value="red" style="--k:#CF2B3A" aria-label="レッド" title="レッド" aria-pressed="false"></button><button type="button" class="staal" value="copper" style="--k:#E0702A" aria-label="カッパー" title="カッパー" aria-pressed="false"></button><button type="button" class="staal" value="gold" style="--k:#DFA22B" aria-label="ゴールド" title="ゴールド" aria-pressed="false"></button><button type="button" class="staal" value="green" style="--k:#3F9F63" aria-label="グリーン" title="グリーン" aria-pressed="false"></button><button type="button" class="staal" value="teal" style="--k:#1C9A92" aria-label="ティール" title="ティール" aria-pressed="false"></button><button type="button" class="staal" value="blue" style="--k:#2F74C8" aria-label="ブルー" title="ブルー" aria-pressed="false"></button><button type="button" class="staal" value="violet" style="--k:#7350C6" aria-label="バイオレット" title="バイオレット" aria-pressed="false"></button></div></fieldset>
+    </article>
+    <article data-stop="cpu">
+      <h2>2つのプロセッサに、もう一度仕事を</h2>
+      <p>Firefoxには、このプロセッサ用の高速なJavaScriptがありません。AnodizedOSのブラウザにはあります。JavaScriptをG5の機械語に変換するコンパイラです。動画、ウェブページ、デスクトップではAltiVecを使います。まさにこうした処理のための回路ですが、Debianの動画ライブラリでは使われていません。</p>
+      <dl class="meting">
+        <div class="groep"><dt>ブラウザのJavaScript（短いほど高速）</dt><dd class="oud" style="--b:100%"><i></i><b>1485 ms</b> <span>変更前</span></dd><dd class="nu" style="--b:13.1%"><i></i><b>194 ms</b> <span>AnodizedOS</span></dd></div>
+        <div class="groep"><dt>1080p動画の1秒あたりのコマ数</dt><dd class="oud" style="--b:40%"><i></i><b>16</b> <span>変更前</span></dd><dd class="nu" style="--b:100%"><i></i><b>40以上</b> <span>AnodizedOS</span></dd></div>
+      </dl>
+      <p>ページのスクロールも滑らかになりました。X1950 XTを載せた私のG5では、Wikipediaが毎秒32コマから48コマに、要素の多いニュースサイトが8コマから25コマになりました。重いページの読み込みには、今でも少し時間がかかります。</p>
+      <p class="klein">Dual Core 2.0で測定。コンパイラはrunlevel5氏をはじめとする方々の成果です。私たちはそれを組み込み、残っていた不具合を直しました。</p>
+    </article>
+    <article data-stop="gpu">
+      <h2>Linuxでは使えなかったカードで3Dを</h2>
+      <p>Appleのファームウェアは、Radeon X1900の3D部分を起動しません。さらに、Linuxが読めるテーブルもカードに入っていません。起動はAnodizedOSのカーネルが行い、テーブルはAMDの公開資料をもとに書いたフリーのビデオBIOSで補います。カードには何も書き込みません。</p>
+      <p>私のX1950 XTでは、Doom 3が1920 × 1200、高画質、影ありで動きます。デモの中を歩いているときは毎秒約41コマ、重い場所で立ち止まると28コマです。</p>
+      <p class="klein">AppleがこのMacに載せていたGeForce 6600 LEでも3Dが使えます。画面がずれて見えるティアリングを防ぐ修正を2つ加えました。</p>
+    </article>
+    <article data-stop="fan">
+      <h2>仕事がないときは静かに</h2>
+      <p>X1900のファンはカードの温度に合わせて回ります。待機中は毎分約2000回転、3Dを4分間動かしたあとで約2900回転です。この制御がないと、一日中全速で回り続けます。</p>
+      <p>様子を見たいときは、メーターをメニューバーに出せます。プロセッサ、グラフィックカード、メモリ、温度、本体のすべてのファンを表示します。</p>
+    </article>
+    <article data-stop="disk">
+      <h2>インストールは2分、あとはおまかせ</h2>
+      <p>インストーラーの質問はひとつずつです。私のG5では、SSDへのコピーに約2分かかりました。ほかのディスクには触れないので、Mac OS Xを別のディスクに残しておけます。</p>
+      <p>その後は「Programs and Updates」が、新しいカーネルから新しいブラウザまで、すべて届けます。勝手にインストールされることはありません。ひとつ前のカーネルも起動メニューに残ります。</p>
+    </article>
+  </div>
+</section>
+
+<section class="bureau" id="desktop">
+  <div class="kop"><h2>これがAnodizedOSの画面です</h2><p>実際のシステムの画面です。右上でライトかダークを選ぶと、Macと同じようにデスクトップも切り替わります。</p></div>
+  <div class="scherm"><div class="beeld" id="beeld"><img data-s="bureau" data-look="dark" data-src="../img/scherm/bureau-donker.webp" alt="デスクトップ"><img data-s="bureau" data-look="light" data-src="../img/scherm/bureau-licht.webp" alt="デスクトップ"><img data-s="cathode" data-look="dark" data-src="../img/scherm/cathode.webp" alt="Cathode"><img data-s="kantoor" data-look="dark" data-src="../img/scherm/kantoor.webp" alt="Writer"><img data-s="programmas" data-look="dark" data-src="../img/scherm/programmas.webp" alt="プログラム"><img data-s="winkel" data-look="dark" data-src="../img/scherm/winkel.webp" alt="アップデート"><img data-s="meters" data-look="dark" data-src="../img/scherm/meters.webp" alt="メーター"><img data-s="terminal" data-look="dark" data-src="../img/scherm/terminal.webp" alt="ターミナル"><img data-s="uiterlijk" data-look="dark" data-src="../img/scherm/uiterlijk.webp" alt="Appearance"><img data-s="stappen" data-look="dark" data-src="../img/scherm/stappen.webp" alt="First Steps"></div></div>
+  <div class="dok" role="tablist" aria-label="プログラム"><button type="button" role="tab" value="bureau" aria-selected="false"><img src="../img/icoon/bestanden.svg" alt="" width="60" height="60">デスクトップ</button><button type="button" role="tab" value="cathode" aria-selected="false"><img src="../img/icoon/cathode.svg" alt="" width="60" height="60">Cathode</button><button type="button" role="tab" value="kantoor" aria-selected="false"><img src="../img/icoon/kantoor.svg" alt="" width="60" height="60">Writer</button><button type="button" role="tab" value="programmas" aria-selected="false"><img src="../img/icoon/raster.svg" alt="" width="60" height="60">プログラム</button><button type="button" role="tab" value="winkel" aria-selected="false"><img src="../img/icoon/programmas.svg" alt="" width="60" height="60">アップデート</button><button type="button" role="tab" value="meters" aria-selected="false"><img src="../img/icoon/meters.svg" alt="" width="60" height="60">メーター</button><button type="button" role="tab" value="terminal" aria-selected="false"><img src="../img/icoon/terminal.svg" alt="" width="60" height="60">ターミナル</button><button type="button" role="tab" value="uiterlijk" aria-selected="false"><img src="../img/icoon/uiterlijk.svg" alt="" width="60" height="60">Appearance</button><button type="button" role="tab" value="stappen" aria-selected="false"><img src="../img/icoon/anodizedos.svg" alt="" width="60" height="60">First Steps</button></div>
+  <div class="uitleg" id="uitleg"><p data-s="bureau" hidden>上にメニューバー、下にDock、ウインドウは好きな場所に。ブラウザはAnodeで、Firefox 153 ESRに独自の変更とuBlock Originを加えたものです。猫とレッサーパンダは、このMacのプロセッサとグラフィックカードのキャラクターです。自分で選ばない限り、壁紙にはなりません。</p><p data-s="cathode" hidden>ウェブサイトを開かずにYouTubeを見るためのプログラムです。サイトのほうは、動画が始まる前から2つのプロセッサを使い切ってしまいます。検索、チャンネルの登録、再生がひとつのウインドウででき、最大1080pに対応します。</p><p data-s="kantoor" hidden>文書、表計算、プレゼンテーションにはLibreOfficeを。WordやExcelのファイルも開けます。</p><p data-s="programmas" hidden>LibreOffice、GIMP、VLC、音楽用のGapless、メール、PDFビューアなどが入っています。ほかのプログラムは「Programs and Updates」からDebianのものを追加できます。</p><p data-s="winkel" hidden>InkscapeやHandBrakeなどのプログラムの追加も、アップデートのインストールも、「Programs and Updates」というひとつのウインドウでできます。どこからでも自分のコンピュータにつながるTailscaleもあります。このプロセッサ用がなかったので、自分たちでビルドしました。</p><p data-s="meters" hidden>2つのプロセッサ、グラフィックカード、メモリ、温度、ファン。メニューバーに出すものは自分で選べます。</p><p data-s="terminal" hidden>新しいウインドウを開くと、まず使っているMacのことを表示します。プロセッサ、グラフィックカード、冷却方式、そして年齢。これは私たちのG5です。</p><p data-s="uiterlijk" hidden>ライト、ダーク、または時刻に合わせて自動で切り替え。壁紙と、G5チームのキャラクターを表示するかどうかも選べます。</p><p data-s="stappen" hidden>ライトかダークか、メーター、天気、スクリーンセーバー、リモートログイン。インストールのあとに一度だけ質問します。どれもあとから変えられます。</p></div>
+</section>
+
+<section class="film wolf" id="hd5770">
+  <div class="kop"><h2>新たな敵？いいえ、仲間です。</h2><p>Radeon HD 5770はPC用のグラフィックカードです。1.1.33から、2005年後期のPower Mac G5で3D、動画、ブラウザに使えるようになりました。再生する前に、音量を少し下げてください。</p><p><a href="guide/#a-graphics-card-made-for-a-pc">取り付ける前に知っておきたいこと</a></p></div>
+  <video controls preload="none" playsinline poster="../media/hd5770.jpg" width="1920" height="1080"><source src="../media/hd5770.mp4" type="video/mp4"></video>
+  <p class="klein">写真と画面は私のG5のものです。キャラクターと音楽はAIで作りました。中で流れる映画は<a href="https://studio.blender.org/projects/spring/">Spring</a>、(CC) Blender Foundation、CC BY 4.0です。試したのは1台のMacと1枚のHD 5770だけです。別のオーナーは、手作業で<a href="https://apfelhammer.de/posts/running-a-pc-amd-radeon-hd-7570-with-full-3d-acceleration-in-a-powermac-g5-late-2005-on-anodizedos/">Radeon HD 7570</a>も動かしました。<a href="https://youtu.be/tPDbSgHeo64">YouTubeで見る</a></p>
+</section>
+
+<section class="film" id="film">
+  <div class="kop"><h2>動いているところを見る</h2><p>90秒。本物のG5が、自分の画面を録画したものです。</p></div>
+  <video controls preload="none" playsinline poster="../media/film.jpg" width="1920" height="1080"><source src="../media/film.mp4" type="video/mp4"></video>
+  <p class="klein">録画中はG5が少し遅くなります。普段はもっと滑らかです。音楽とキャラクターはAIで作りました。中で流れる映画は<a href="https://studio.blender.org/projects/spring/">Spring</a>、(CC) Blender Foundation、CC BY 4.0です。<a href="https://youtu.be/WWYDD7dDRWc">YouTubeで4K版を見る</a></p>
+  <details class="telefoon"><summary>同じG5をスマートフォンで撮影</summary><video controls preload="none" playsinline poster="../media/telefoon.jpg" width="1920" height="1080"><source src="../media/telefoon.mp4" type="video/mp4"></video><p class="klein">起動音からメーターまでの83秒。画像は少し粗く、早送りの部分は画面に表示しています。ここで流れる映画もSpringです。<a href="https://youtu.be/dLYnHhdyLkY">YouTubeで4K版を見る</a></p></details>
+</section>
+
+<section class="keuze" id="mac" data-merk="ati">
+  <div class="binnen">
+    <h2>私のMacで動く？</h2>
+    <p class="zin">私のMacは<select id="kies-mac" aria-label="対応機種"><option value="dc20">G5 Dual Core 2.0</option><option value="dc23">G5 Dual Core 2.3</option><option value="quad">G5 Quad 2.5</option><option value="dual">デュアルプロセッサのG5（2003〜2005年）</option><option value="single">シングルプロセッサのG5（2003〜2004年）</option><option value="imac04">iMac G5（2004年）</option><option value="imac05">iMac G5（2005年前期）</option><option value="isight">iMac G5（iSight搭載）</option><option value="xserve">Xserve G5</option><option value="g4">G4搭載のMac</option></select><span id="met">、カードは<select id="kies-kaart" aria-label="グラフィックカード"></select></span>。</p>
+    <div class="uitslag" aria-live="polite"><p class="oordeel" id="oordeel"></p><p id="toelichting"></p></div>
+    <p class="klein">AnodizedOSが実際に動いたのは8台です。私のDual Core 2.0と、速度を半分に落としたQuad 2.5。ほかのオーナーの、全速で動くQuad 2.5が1台、Dual Core 2.0が3台、それより古いデュアル2.0が2台。それ以外の機種については、確かめた結果ではなく、ソフトウェアの対応状況を書いています。試してみたら、「About This Mac」の「Copy Summary」を使ってください。フォーラムやメールに貼り付けられる、Macの短い説明文ができます。<a href="https://github.com/firehawk-86/anodizedos/blob/main/MODELS.md">すべての機種とカード</a></p>
+    <button type="button" class="tekstknop" id="figuren" data-weg="キャラクターを隠す" data-terug="キャラクターを表示">キャラクターを隠す</button>
+  </div>
+  <div class="duo" id="duo" aria-hidden="true"><img id="duo1" alt="" hidden><img id="duo2" alt="" hidden></div>
+</section>
+
+<section class="anderen" id="others">
+  <img src="../img/anderen-tak-1200.webp" srcset="../img/anderen-tak-1200.webp 1200w, ../img/anderen-tak-2400.webp 2400w" sizes="(max-width: 1100px) 100vw, 66vw" width="1200" height="677" loading="lazy" alt="木の机の上のPower Mac G5と、AnodizedOSのデスクトップを映すApple Cinema Display、日本語キーボード">
+  <div class="kop"><h2>ディスプレイ込みで約38ドル</h2><p>このG5とCinema Displayは、Tak_Createさんがジャンク品として見つけたものです。Appleが載せたGeForce 6600 LEがそのまま入っています。AnodizedOSはDVDから動いているので、ディスクのMac OS X Tigerはそのままです。CathodeではYouTubeが滑らかに再生されます。</p><blockquote lang="en">“this os feels crisp, clean, and built specifically for this machine”</blockquote><p class="klein">写真とコメント：<a href="https://github.com/tak-japan">Tak_Create</a></p></div>
+</section>
+
+<section class="installeren" id="install">
+  <div class="kop"><h2>G5にインストールする</h2><p>必要なものは、メモリ2 GB（できれば4 GB）、4 GB以上のUSBメモリかDVD、そしてインストール先として14 GB以上のディスクです。</p><p>手順はガイドでひとつずつ説明しています。英語配列以外のキーボードでの入力方法もあります。 <a href="guide/">ガイド</a></p></div>
+  <p class="let-op">インストールすると、選んだディスクの中身はすべて消えます。大切なデータは先にバックアップしてください。また、これを唯一のコンピュータとして使うのは避けてください。</p>
+  <ol class="stappen">
+    <li><h3>ダウンロード</h3><p>これはテスト版です。バージョン1.1.33、2027年1月1日公開。 <a href="whats-new/">更新情報</a></p><p class="downloads"><a class="knop" href="https://github.com/firehawk-86/anodizedos/releases/download/v1.1.33/AnodizedOS-1.1-g5-usb.img">USBメモリ用、1.8 GB</a><a class="knop tweede" href="https://github.com/firehawk-86/anodizedos/releases/download/v1.1.33/AnodizedOS-1.1-g5.iso">DVD用、1.3 GB</a></p></li>
+    <li><h3>書き込む</h3><p>USBメモリには、balenaEtcher、Raspberry Pi Imager、または<code>dd</code>で書き込みます。USBメモリの中身は消えます。DVD用のイメージは、普通のDVDに書き込めます。</p></li>
+    <li><h3>そこからMacを起動する</h3><p>Macの起動中に<kbd>Cmd</kbd> <kbd>Option</kbd> <kbd>O</kbd> <kbd>F</kbd>を、文字の出た白い画面が現れるまで押し続けます。次の行を入力してReturnキーを押してください。そのあと数分間は何も起きていないように見えますが、MacによるUSBメモリの読み込みが遅いためです。</p><figure class="of"><pre>0 &gt; <kbd>boot ud:2,\\:tbxi</kbd><i></i></pre><figcaption>G5のOpen Firmware</figcaption></figure><p>DVDなら何も入力する必要はありません。<kbd>Option</kbd>を押し続けて、AnodizedOSの「A」が付いたディスクを選びます。</p></li>
+    <li><h3>試す、またはインストールする</h3><p>言語を選び、TryかInstallを押します。Tryで試すだけなら、Macには何の変更も加えません。</p><img class="welkom" src="../img/scherm/welkom.webp" width="904" height="589" loading="lazy" alt="AnodizedOSの最初のウインドウ。言語の一覧と、TryとInstallのボタンがある。"></li>
+  </ol>
+  <details><summary>ダウンロードしたファイルが本物か確かめる</summary><p>イメージ、<code>SHA256SUMS</code>、<code>SHA256SUMS.asc</code>、<a href="https://github.com/firehawk-86/anodizedos/blob/main/overlay/usr/share/keyrings/anodizedos.gpg">anodizedos.gpg</a>を同じフォルダに入れます。</p><pre class="code">sha256sum -c --ignore-missing SHA256SUMS
+gpg --import anodizedos.gpg
+gpg --verify SHA256SUMS.asc SHA256SUMS</pre><p>「Good signature from AnodizedOS」と、次のフィンガープリントが表示されれば本物です： <code>EBDD E539 386F BDD3 6C75 9377 CC5C 37C3 314A F672</code></p></details>
+</section>
+
+<section class="eerlijk" id="limits">
+  <h2>できないこと</h2>
+  <ul><li><b>スリープ。</b>Radeon X1900では画面が戻らないため、スタンバイは無効にしています。代わりに休止状態を試せます。開いているものをすべてディスクに保存して、Macの電源を切ります。First Stepsで有効にするまではオフです。確認したのは1台のMacで、カードはRadeon X1950 XTとGeForce 6600 LEだけです。</li><li><b>ブラウザでのYouTube</b>は480pまでです。それより上はCathodeを使ってください。毎秒60コマの1080pは、G5には荷が重すぎます。</li><li><b>NetflixとSpotifyのウェブプレーヤー。</b>このプロセッサには、コピー防止技術の公式モジュールがありません。</li><li><b>当日中のセキュリティ更新。</b>Debianには、このプロセッサを担当するセキュリティチームがありません。修正は次のバージョンで届けます。</li><li><b>G4。</b>32ビットだからです。</li><li><b>インストール直後のAirPort。</b>このカードには、私たちが配布できないファイルが必要です。一度ネットワークケーブルをつなぎ、First Stepsにある専用のボタンを押してください。実物のカードではまだ試していません。お持ちの方は、<a href="https://github.com/firehawk-86/anodizedos/issues">結果を教えてください</a>。</li></ul>
+</section>
+
+<section class="over" id="about">
+  <div class="brief">
+    <h2>なぜ始めたのか</h2>
+    <p>こんにちは！古いコンピュータやアーケードゲーム機、ゲーム機をいじるのが好きな、オランダのミレニアル世代の男です。週に3回トレーニングもしています。20キロもあるコンピュータが屋根裏部屋に置いてあると、これが役に立ちます。</p>
+    <p>Power Mac G5に惹かれるのは、PowerPCプロセッサだからです。x86やARMとはひと味違います。それに、屋根裏部屋をいい具合に暖めてくれます。Linuxも長年の趣味で、自分のPCでも使っています。</p>
+    <p>G5ではいつも同じ問題にぶつかりました。Linuxは古すぎるか、インストールが難しすぎるか。何より、私のRadeon X1900 XTがまともに動いたことがありませんでした。そこへAIがここまで進化して、もう言い訳ができなくなり、自分で作ってみることにしました。</p>
+    <p>それに、「時代遅れ」のハードウェアにもう一度役目を与えるのは楽しいものです。私のG5はもう21歳。アメリカでも、やっとお酒が飲める年齢です。</p>
+    <p class="af">firehawk-86</p>
+  </div>
+  <figure><img src="../img/voorkant.webp" width="1400" height="1867" loading="lazy" alt="屋根裏部屋の白い机に置かれたPower Mac G5の前面。穴の並んだパネルの電源ランプが点いている"></figure>
+  <figure class="tweede"><img src="../img/open-eigen.webp" width="1800" height="1350" loading="lazy" alt="側面のパネルを外した同じG5。プロセッサの上に赤いRadeon X1900が見える"><figcaption>X1900を載せた私のG5の内部。このページの数値は、すべてこの1台で測りました。</figcaption></figure>
+  <div class="ai"><h2>作ったのは主にAI、方向を決めて試したのは私</h2><p>コードのほとんどとこのサイトの文章は、AnthropicのAIモデル、Claudeが書きました。私はアイデアを出し、何を入れるか、どんな見た目にするかを決め、自分のG5で使っています。そこで、どのテストでも見つからなかった不具合がいくつも見つかりました。</p><p>コードを1行ずつ確認した人間はいません。パッチ、スクリプト、テストはすべて<a href="https://github.com/firehawk-86/anodizedos">GitHubで公開</a>しているので、自分の目で確かめられます。</p></div>
+  <figure class="plank"><div><img class="groot" src="../img/quad.webp" width="1800" height="1350" loading="lazy" alt="床に置かれたPower Mac G5 Quad。側面が開き、水冷装置のカバーも外れている"><img src="../img/plank-imac.webp" width="1500" height="945" loading="lazy" alt="棚に並んだ2台のiMac G3。1台は青いスピーカー付き、もう1台は白。上にはケーブルと基板がある"><img src="../img/plank-g3g4.webp" width="1200" height="960" loading="lazy" alt="ベージュのPower Macintosh G3タワー。上にキーボードとマウス、隣に銀色のPower Mac G4"></div><figcaption>PowerPCの家族たち：水冷装置の付いた私のQuad、2台のiMac G3、Power Macintosh G3、Power Mac G4。G3とG4は32ビットなので、AnodizedOSは動きません。</figcaption></figure>
+  <div class="hulp" id="quad"><h2>私のQuadの復活に、力を貸してもらえませんか？</h2><div><p>水漏れはありませんが、過熱します。全速では、2つ目のプロセッサが3秒で92 °Cに達します。熱伝導グリスを2回塗り直しても変わらず、水冷装置の交換は私には難しすぎます。経験のある方や、アイデアのある方は、<a href="https://github.com/firehawk-86/anodizedos/issues">GitHub</a>か<a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">MacRumors</a>で連絡をください。</p><details class="wat"><summary>分かっていることと、試したこと</summary><ul><li><b>本体。</b>2005年後期のQuad 2.5。ポンプ1基のDelphi製水冷装置（603-8505-B）付きです。起動し、動作します。水漏れも腐食も見当たりません。</li><li><b>待機中。</b>1つ目のプロセッサは39 °C、2つ目は46 °Cと55 °C。この時点でポンプはすでに最大の毎分約3600回転で動いています。</li><li><b>全速時。</b>3秒後には、最も熱いコアが2つ目のプロセッサで92 °C、1つ目で66 °Cになります。そこでテストを止めます。</li><li><b>熱伝導グリス。</b>両方のプロセッサで2回塗り直しました。最後はMX-4を薄く塗りましたが、変化はありませんでした。</li><li><b>Apple純正のテスト</b>（Apple Service Diagnostic 2.6.3）では、両方のプロセッサが不合格です：「Processor Max. temperature exceeded」と「Processor 1 communications error」。</li><li><b>速度を落とすと</b>安定します。4つのコアをすべて使って90秒後に62 °Cです。</li><li><b>修理も行うコンピュータ博物館</b>に見てもらいましたが、断られました。新しいポンプとラジエーターが必要で、部品だけで数百ユーロ、作業に何時間もかかり、そのあとで水漏れが始まるおそれもあるそうです。</li><li><b>私の推測</b>（証明はできていません）：2つ目のプロセッサで冷却液の流れが悪いか、プロセッサカード自体の故障です。</li></ul></details></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="slot"><p>あなたのG5も、まだ屋根裏部屋で眠っていますよね？</p><p class="knoppen"><a class="knop" href="#install">バージョン1.1.33を入手</a></p></div>
+  <div class="onder">
+    <ul><li><a href="https://github.com/firehawk-86/anodizedos">ソースコード</a></li><li><a href="guide/">ガイド</a></li><li><a href="whats-new/">すべてのバージョン</a></li><li><a href="https://github.com/firehawk-86/anodizedos/issues">問題を報告</a></li><li><a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">MacRumorsのスレッド</a></li><li><a href="https://www.youtube.com/@AnodizedOS">YouTube</a></li></ul>
+    <p>64ビットPowerPC用の<a href="https://www.ports.debian.org/">Debian Ports</a>とXfceデスクトップの上に作られています。runlevel5/firefox-ppc64、Olsro/powervlc、G4 Linuxプロジェクト、Vince Liuice氏に感謝します。独自のスクリプトはMIT、カーネルの変更はGPL-2.0、ブラウザの変更はMPL-2.0です。</p>
+    <p>側面を開けたG5の写真：Bernie Kohl、CC0。アルマイトの色は私たちが加えました。ブラウザに表示しているのは、Wikipediaの<a href="https://en.wikipedia.org/wiki/Power_Mac_G5">Power Mac G5</a>（CC BY-SA 4.0）です。欧文書体：Special Gothic、OFL。</p>
+    <p>AnodizedOSは、Apple、Mozilla、Debian、AMD、NVIDIA、Anthropic、Tailscale、id Software、Wikipediaが製作または推奨するものではありません。Power MacはApple、FirefoxはMozilla、DebianはSoftware in the Public Interest, Inc.の商標です。</p>
+    <p>このページはAIが翻訳したもので、日本語を母語とする方の確認はまだ受けていません。間違いを見つけたら、<a href="https://github.com/firehawk-86/anodizedos/issues">教えてください</a>。</p>
+  </div>
+</footer>
+<script>window.T={"o_ja": "動きます。開発に使っているのが、この組み合わせです。", "o_half": "動きます。冷却が正常なら全速でも動きます。", "o_lezer": "動きます。まったく同じMacとカードで使っているオーナーがいます。", "o_beide": "おそらく動きます。このMacもこのカードも動いていますが、この組み合わせはまだ試されていません。", "o_kaart": "おそらく動きます。カードは確認済みですが、このMacは未確認です。", "o_mac": "おそらく動きます。Macは確認済みですが、このカードは未確認です。", "o_misschien": "動くかもしれません。まだ誰も試していません。", "o_nee": "動きません。32ビットのMacです。", "u_x1900": "追加のファイルなしで3Dが使えます。Mac用に書き換えたPC用のX1950 XTで確認し、512 MBのメモリをすべて使えています。", "u_hd5770": "PC用に作られたカードで、1.1.33で新しく対応しました。3Dが使え、H.264動画のデコードもカードが行います。AnodizedOSが起動するまで画面は出ないので、Mac用のカードは残しておいてください。", "u_6600le": "独自の修正を加えて、3Dが使えます。X1900よりは遅めです。1.1.32では、別のオーナーのDoom 3が1024x768で毎秒約10コマです。この点ではMac OS Xのほうが速く、25〜30コマです。", "u_6600": "6600 LEと同じドライバーで3Dが使えます。私のQuadで確認しました。1.1.32からはOpenArenaが1024x768で毎秒約58コマと快適です。Doom 3はまだ遅く、15〜20コマです。", "u_7800": "6600 LEと同じ系統のドライバーです。このカードでは3Dの表示が乱れるという報告があります。", "u_fx4500": "別のオーナーがQuadで使っています。デスクトップ、ブラウザ、YouTubeは動きますが、全画面の動画はカクつきます。3Dゲームの報告はまだありません。このカードでは3Dの表示が乱れるという報告があります。", "u_9600": "別のオーナーが2003年のデュアル2.0で、DVDからもディスクからも動かしています。デスクトップが遅く、原因を調べているところです。DVIとADCの両方があるカードでは、DVIを使ってください。", "u_9800": "ドライバーはチップに対応していますが、このMac用カードの配線までは分かっていません。もう一方の端子から映像が出るかもしれません。DVIとADCの両方があるカードでは、DVIを使ってください。", "u_6800": "6600 LEと同じ系統のドライバーです。", "u_fx": "メモリ64 MBの古いチップです。基本的なデスクトップ表示だけと考えてください。", "u_imac05": "ドライバーはチップに対応していますが、このiMacは機種として登録されていません。", "u_isight": "ドライバーにこのiMacが登録されています。カメラとリモコンは確認していません。", "u_xserve": "簡単なPCIカードで画面は出ますが、実用的な3Dは使えません。カードなしでも、SSH経由で使えます。", "u_ander": "画面が黒いままなら、起動メニューで「Safe graphics」を選んでください。遅くなりますが、すべて使えます。ディスクにインストールしたあとは、起動に失敗すると自動でこのモードになります。", "u_g4": "AnodizedOSにはG5の64ビットプロセッサが必要です。G4にはG4 Linuxプロジェクトがあります。", "u_quad": "私もQuadを持っています。水冷装置が劣化しているため、全速では過熱して固まりますが、半分の速度なら問題なく動きます。<a href=\"#quad\">力を貸してもらえませんか？<\/a>冷却が正常なら全速でも動くことを、別のオーナーがRedditで見せてくれました。", "u_meld": "試してみましたか？ただ普通に動いたというだけでも、<a href=\"https://github.com/firehawk-86/anodizedos/issues\">結果を教えてください<\/a>。", "ander": "その他のカード"};window.R="../";window.L="ja";window.B=""</script>
+<script src="../pagina.js?acce5f85"></script>
+</body>
+</html>

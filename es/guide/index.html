@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guía de AnodizedOS</title>
+<meta name="description" content="De una memoria USB vacía a un Power Mac G5 que funciona con AnodizedOS, y lo que puedes hacer tú mismo si algo va mal.">
+<link rel="canonical" href="https://anodizedos.github.io/es/guide/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anodizedos.github.io/es/guide/"><meta property="og:locale" content="es_ES"><meta property="og:image" content="https://anodizedos.github.io/img/deel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Guía de AnodizedOS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Guía de AnodizedOS"><meta property="og:description" content="De una memoria USB vacía a un Power Mac G5 que funciona con AnodizedOS, y lo que puedes hacer tú mismo si algo va mal.">
+<link rel="icon" href="../../img/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anodizedos.github.io/guide/"><link rel="alternate" hreflang="nl" href="https://anodizedos.github.io/nl/guide/"><link rel="alternate" hreflang="de" href="https://anodizedos.github.io/de/guide/"><link rel="alternate" hreflang="fr" href="https://anodizedos.github.io/fr/guide/"><link rel="alternate" hreflang="es" href="https://anodizedos.github.io/es/guide/"><link rel="alternate" hreflang="ja" href="https://anodizedos.github.io/ja/guide/"><link rel="alternate" hreflang="x-default" href="https://anodizedos.github.io/guide/">
+<link rel="preload" href="../../fonts/special-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var s;try{s=localStorage.getItem('look')}catch(e){}d.dataset.look=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="../../stijl.css?acce5f85">
+</head>
+<body>
+<a class="sla-over" href="#inhoud">Ir al texto</a>
+<header class="balk">
+  <a class="merk" href="../#top" aria-label="AnodizedOS"><svg viewBox="36 40 184 176" aria-hidden="true"><path fill-rule="evenodd" d="M109 46H147L215 210H169L128 108L87 210H41z"/><path d="M140.9 140L155.4 176H120z"/></svg><span>AnodizedOS</span></a>
+  <nav id="pagina" aria-label="Portada"><a href="../#desktop">Escritorio</a><a href="../#mac">Tu Mac</a><a href="../#install">Instalar</a><a href="../#about">Acerca de</a><a href="./" aria-current="page">Guía</a><a href="../whats-new/">Novedades</a><a class="buiten" href="https://github.com/firehawk-86/anodizedos">GitHub</a></nav>
+  <div class="rechts">
+    <label class="taal"><span class="alleen-voorlezen">Idioma</span><select id="taal"><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es" selected>Español</option><option value="ja" lang="ja">日本語</option></select></label>
+    <button class="maan" id="look" type="button" aria-label="Claro u oscuro" title="Claro u oscuro"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor"/></svg></button>
+    <button class="maan menu" id="menu" type="button" aria-label="Portada" aria-expanded="false" aria-controls="pagina"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 6.5h15M2.5 13.5h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="inhoud" class="nieuws gids">
+<div class="kop"><h1>Tu primera vez con AnodizedOS</h1><p class="intro" lang="en">For people who know their Mac, but not Linux. From an empty USB stick to a working G5, and what you can do yourself when something goes wrong.</p><p class="klein">La guía está en inglés.</p></div>
+<div class="boek">
+<nav class="hoofdstukken" aria-label="Capítulos" lang="en"><details open><summary>Capítulos</summary><p>Getting started</p><ol><li><a href="#before-you-start">Before you start</a></li><li><a href="#make-the-usb-stick">Make the USB stick</a></li><li><a href="#start-the-g5-from-the-stick">Start the G5 from the stick</a></li><li><a href="#try-it-first">Try it first</a></li><li><a href="#install-it">Install it</a></li><li><a href="#the-first-ten-minutes">The first ten minutes</a></li></ol><p>Using it, and when something goes wrong</p><ol><li><a href="#finding-your-way">Finding your way</a></li><li><a href="#keys">Keys</a></li><li><a href="#programs-and-updates">Programs and updates</a></li><li><a href="#files-disks-and-servers">Files, disks and servers</a></li><li><a href="#two-hard-disks">Two hard disks</a></li><li><a href="#a-graphics-card-made-for-a-pc">A graphics card made for a PC</a></li><li><a href="#films-and-youtube">Films and YouTube</a></li><li><a href="#music-photos-office-and-mail">Music, photos, office and mail</a></li><li><a href="#backup">Backup</a></li><li><a href="#remote-login">Remote login</a></li><li><a href="#firewall">Firewall</a></li><li><a href="#the-terminal">The Terminal</a></li><li><a href="#when-something-goes-wrong">When something goes wrong</a></li><li><a href="#ask-for-help">Ask for help</a></li><li><a href="#what-does-not-work">What does not work</a></li></ol></details></nav>
+<script>if(matchMedia('(max-width:860px)').matches)document.querySelector('.hoofdstukken details').open=false</script>
+<div class="gidstekst" lang="en">
+<section id="before-you-start"><h2><a href="#before-you-start">Before you start</a></h2>
+<ul><li>
+<p><b>A Mac with a G5 processor.</b> A G4, iBook or PowerBook will not work. Which models and graphics cards have been tried is in <a href="https://github.com/firehawk-86/anodizedos/blob/main/MODELS.md">this list</a>.</p>
+</li><li>
+<p><b>2 GB of memory.</b> 4 GB or more is better.</p>
+</li><li>
+<p><b>A hard disk or SSD of at least 14 GB that may be erased.</b> AnodizedOS takes the whole disk.</p>
+</li><li>
+<p><b>A USB stick of 4 GB or more</b> that may be erased, and another computer to make it on.</p>
+</li><li>
+<p><b>A copy of the files you want to keep.</b> Installing cannot be undone.</p>
+</li></ul>
+<p>Two hard disks in your Mac? Read <a href="#two-hard-disks">Two hard disks</a> first.</p>
+</section>
+<section id="make-the-usb-stick"><h2><a href="#make-the-usb-stick">Make the USB stick</a></h2>
+<ol><li>
+<p>Download the file that ends in <code>-usb.img</code> from <a href="https://github.com/firehawk-86/anodizedos/releases">Releases</a>.</p>
+</li><li>
+<p>Open <a href="https://etcher.balena.io/">balenaEtcher</a> or Raspberry Pi Imager, pick the file, pick the stick, and write. Look twice at the name of the stick: everything on it is erased.</p>
+</li><li>
+<p>Your computer may say afterwards that it cannot read the stick. That is normal. Do not let it format the stick.</p>
+</li></ol>
+<p>You can also burn the file that ends in <code>.iso</code> to a DVD. Starting from a DVD is easier, but slower.</p>
+</section>
+<section id="start-the-g5-from-the-stick"><h2><a href="#start-the-g5-from-the-stick">Start the G5 from the stick</a></h2>
+<ol><li>
+<p>Put the stick in the G5 while it is off.</p>
+</li><li>
+<p>Press the power button and hold <b>Cmd + Option + O + F</b> right away, until a white screen with text appears. This is Open Firmware, the part of the Mac that starts everything.</p>
+</li><li>
+<p>Type this line and press Return:</p>
+<pre class="code" tabindex="0">boot ud:2,\\:tbxi</pre>
+<p>There are two backslashes, and no space after the comma.</p>
+</li><li>
+<p>Wait. The Mac reads a stick slowly at this point, so it can take a few minutes before you see our A.</p>
+</li><li>
+<p>A menu appears. <b>Try or install AnodizedOS</b> starts by itself.</p>
+</li></ol>
+<p><b>With a DVD:</b> hold <b>Option (⌥)</b> while the Mac starts, and choose the disc with our A on it. Nothing happens, as on a G5 of 2003? Hold <b>C</b> at the start instead.</p>
+<p><b>No American keyboard?</b> Open Firmware reads every keyboard as an American one, so some keys give another sign than the one printed on them:</p>
+<ul><li>
+<p><code>:</code> is Shift with the key to the right of L. On a German keyboard that is Ö.</p>
+</li><li>
+<p><code>\</code> is on the key next to Return. On a German keyboard that is #.</p>
+</li><li>
+<p>Is there no key that gives <code>\</code>? Then this line does the same without it. It comes from the <a href="https://netbsd.org/ports/macppc/faq.html">NetBSD guide</a>; I have not needed it myself.</p>
+<pre class="code" tabindex="0">&quot; boot ud:2,&quot;(5C5C):tbxi&quot; evaluate</pre>
+<p>The space after the first <code>&quot;</code> belongs there. <code>&quot;</code> is Shift with the second key to the right of L, <code>(</code> is Shift 9 and <code>)</code> is Shift 0.</p>
+</li></ul>
+<p><b>Typed something wrong?</b> Type the line again. To leave Open Firmware, type <code>mac-boot</code> and press Return: the Mac then starts as usual.</p>
+</section>
+<section id="try-it-first"><h2><a href="#try-it-first">Try it first</a></h2>
+<p>Choose your language, then <b>Try AnodizedOS</b>. Nothing on your Mac changes. Look at these before you install:</p>
+<ul><li>
+<p>Are the colours right, and is the picture steady?</p>
+</li><li>
+<p>Do you hear sound? Click the speaker in the bar to choose between speakers, headphones and line out.</p>
+</li><li>
+<p>Does the internet work? A network cable works right away. AirPort needs one step first, see "No internet" in <a href="#when-something-goes-wrong">When something goes wrong</a>.</p>
+</li><li>
+<p>Open <b>About This Mac</b> in the A menu. It shows your model, your graphics card and whether 3D is on.</p>
+</li></ul>
+<p>From a stick everything is slower than from a disk.</p>
+</section>
+<section id="install-it"><h2><a href="#install-it">Install it</a></h2>
+<p>Double-click <b>Install AnodizedOS</b> on the desktop, or choose it at the start.</p>
+<ol><li>
+<p><b>Language.</b></p>
+</li><li>
+<p><b>The disk.</b> You see every disk that is large enough. Look at the size and the name.</p>
+</li><li>
+<p><b>Erase this disk?</b> The window tells you what will be lost. This is the last moment to go back. Copying starts right after it.</p>
+</li><li>
+<p><b>Keyboard and time zone.</b> There is a field to test your keys.</p>
+</li><li>
+<p><b>Light or dark.</b> You can change it later.</p>
+</li><li>
+<p><b>Your account.</b> Choose a password you will remember: you also need it to install programs. The name is hard to change later, so check it for typing mistakes.</p>
+</li></ol>
+<p>On my G5 with an SSD it takes about two minutes. An old hard disk takes longer. When it is done, restart and take the stick out as soon as the screen turns black.</p>
+</section>
+<section id="the-first-ten-minutes"><h2><a href="#the-first-ten-minutes">The first ten minutes</a></h2>
+<ol><li>
+<p><b>First Steps</b> opens by itself: your look, the bar, the weather, the screensaver, AirPort and backups. You find it again in the A menu.</p>
+</li><li>
+<p><b>Programs and Updates</b>, also in the A menu, finds, installs and updates programs. A small arrow in the bar tells you when something new is waiting. Nothing is installed until you say so.</p>
+</li><li>
+<p><b>YouTube</b> plays best in <b>Cathode</b>, our own program. The website itself is heavy for a G5.</p>
+</li><li>
+<p><b>Back In Time</b> makes backups. Set it up before you need it.</p>
+</li></ol>
+<p>Everything below is also in <b>Help</b> in the A menu. That works without the internet too.</p>
+</section>
+<section id="finding-your-way"><h2><a href="#finding-your-way">Finding your way</a></h2>
+<ul><li>
+<p>The <b>A</b> at the top left is the menu of your Mac: settings, updates, lock, restart and shut down.</p>
+</li><li>
+<p>The dock at the bottom holds your programs. It slides away when a window reaches it. Move the mouse to the bottom edge to see it again.</p>
+</li><li>
+<p>Search with the magnifier in the bar: type the first letters of a program.</p>
+</li><li>
+<p>The half circle in the bar switches between light and dark. In <b>Appearance</b> you can let the clock decide. You choose another wallpaper there too, and it is also used on the login screen. Light and dark each have their own.</p>
+</li><li>
+<p>Double-click an empty part of the bar to change its background.</p>
+</li><li>
+<p>Meters, the weather and the screensaver are in <b>First Steps</b>.</p>
+</li></ul>
+</section>
+<section id="keys"><h2><a href="#keys">Keys</a></h2>
+<p>⌘ C copies and ⌘ V pastes, as on every Mac. On a keyboard for Windows, the Windows key and Ctrl both do what ⌘ does, and Alt is ⌥.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Keys</th><th scope="col">What they do</th></tr></thead><tbody><tr><td>⌘ Space</td><td>Search</td></tr><tr><td>F4</td><td>All programs</td></tr><tr><td>F3</td><td>Show the desktop</td></tr><tr><td>⌥ Tab</td><td>Next window</td></tr><tr><td>⌥ F4</td><td>Close the window</td></tr><tr><td>F13</td><td>Picture of the screen: drag a part, or click a window</td></tr><tr><td>⌘ ⇧ 4</td><td>The same, for a keyboard without F13</td></tr><tr><td>⌘ ⇧ 3</td><td>Picture of the whole screen, at once</td></tr><tr><td>⌘ ⌥ L</td><td>Lock the screen</td></tr><tr><td>⌘ ⌥ Esc</td><td>Force quit: click the window that hangs</td></tr><tr><td>⌘ ⌥ T</td><td>Terminal</td></tr><tr><td>⌘ ⌥ ← →</td><td>Other desktop</td></tr></tbody></table></div>
+<p>A picture of the screen is saved in <b>Pictures</b> and is also on the clipboard: paste it right away with ⌘ V.</p>
+</section>
+<section id="programs-and-updates"><h2><a href="#programs-and-updates">Programs and updates</a></h2>
+<p>With <b>Programs and Updates</b> you find, install and remove programs.</p>
+<p>Once a day your Mac looks whether there is something new. If so, a small arrow appears in the bar. Nothing is installed until you say so, and settings you changed stay as they are.</p>
+</section>
+<section id="files-disks-and-servers"><h2><a href="#files-disks-and-servers">Files, disks and servers</a></h2>
+<ul><li>
+<p>A USB stick or disk appears on the desktop. Eject it there before you pull it out.</p>
+</li><li>
+<p>Disks with Mac OS X can be read. Most of them cannot be written to, because Mac OS X keeps a journal that Linux leaves alone.</p>
+</li><li>
+<p>For a NAS or another computer choose <b>Connect to Server</b>. It finds NFS and SMB shares and can connect them each time you start.</p>
+</li></ul>
+</section>
+<section id="two-hard-disks"><h2><a href="#two-hard-disks">Two hard disks</a></h2>
+<p>You can keep Mac OS X on one hard disk and have AnodizedOS on the other, in the upper or the lower bay.</p>
+<ul><li>
+<p>To choose a disk, hold Option (⌥) while the Mac starts.</p>
+</li><li>
+<p>After you move the disk to the other bay you may see a small folder for a moment. The Mac looks in the old bay first, and then goes on.</p>
+</li></ul>
+<p>Did you install AnodizedOS before version 1.1.32, and does it not start from the lower bay? Start it once by hand. Hold ⌘ ⌥ O F while the Mac starts. In the white screen, type these two lines, each followed by Return:</p>
+<pre class="code" tabindex="0">load sd1:2,\System\Library\CoreServices\grub.elf
+go</pre>
+<p>Then renew the start files in <b>Terminal</b>. After that it starts by itself:</p>
+<pre class="code" tabindex="0">sudo anodizedos-opstart again</pre>
+</section>
+<section id="a-graphics-card-made-for-a-pc"><h2><a href="#a-graphics-card-made-for-a-pc">A graphics card made for a PC</a></h2>
+<p>AnodizedOS knows the <b>Radeon HD 5770</b>, also one made for a PC. Only a G5 of late 2005 (Dual-Core or Quad) has a slot for it.</p>
+<ol><li>
+<p>Leave the Mac's own graphics card in, and put the new card in beside it.</p>
+</li><li>
+<p>Start the Mac and open <b>Graphics Card</b> in the menu. Under "Starting with only this card" it says whether the Mac is ready for that. If not, choose <b>Prepare</b>.</p>
+</li><li>
+<p>Only then take the Mac's own card out. Otherwise the Mac hangs when it starts: no picture, and the fans blow at full speed. Put the Mac card back in and it starts again.</p>
+</li></ol>
+<p>With only a PC card you do not see the start menu. The picture comes when AnodizedOS starts.</p>
+</section>
+<section id="films-and-youtube"><h2><a href="#films-and-youtube">Films and YouTube</a></h2>
+<ul><li>
+<p><b>Cathode</b> is our own program for YouTube: search, follow channels and watch in one window.</p>
+</li><li>
+<p>Films from your disk play best in <b>mpv</b>, up to 1080p. <b>VLC</b> plays them too and has menus and buttons.</p>
+</li><li>
+<p>YouTube in the browser is heavy for a G5: 480p is the most it can do. Click the button left of the star in the address bar and the same film plays in mpv.</p>
+</li></ul>
+</section>
+<section id="music-photos-office-and-mail"><h2><a href="#music-photos-office-and-mail">Music, photos, office and mail</a></h2>
+<ul><li>
+<p><b>Gapless</b> plays the music in your Music folder. You can choose another folder in its settings.</p>
+</li><li>
+<p><b>Ristretto</b> shows photos, <b>GIMP</b> edits them.</p>
+</li><li>
+<p><b>LibreOffice</b> opens and saves Word, Excel and PowerPoint files.</p>
+</li><li>
+<p><b>Claws Mail</b> is there for mail. It asks for the servers of your mail provider.</p>
+</li></ul>
+</section>
+<section id="backup"><h2><a href="#backup">Backup</a></h2>
+<p>Back In Time copies your files to another disk or a server, and can do so by itself every day. You reach it from <b>First Steps</b>. Set it up before you need it.</p>
+</section>
+<section id="remote-login"><h2><a href="#remote-login">Remote login</a></h2>
+<p>Remote login (SSH) is off unless you ticked it during installation. Switch it on and off in <b>First Steps</b>. It also shows what to type on the other computer.</p>
+<p>When you start from the stick there is a password with it that lasts until the next start. Anyone on your network can then try to log in, so choose a good password.</p>
+</section>
+<section id="firewall"><h2><a href="#firewall">Firewall</a></h2>
+<p>The <b>Firewall</b> keeps out connections you did not ask for. In a new installation it is on. If your system was updated from before 1.1.30, it is off until you switch it on.</p>
+<p>Remote login, Tailscale and finding printers and other computers keep working. The same window shows how to let a program of your own through.</p>
+</section>
+<section id="the-terminal"><h2><a href="#the-terminal">The Terminal</a></h2>
+<p>You can use your Mac without ever opening the <b>Terminal</b>. It is useful when something does not work, because programs tell more there than in a window.</p>
+<p>Open it with ⌘ ⌥ T, type a line and press Return.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Type</th><th scope="col">What it shows</th></tr></thead><tbody><tr><td><code>ls</code></td><td>the files in this folder</td></tr><tr><td><code>cd Documents</code></td><td>nothing: it goes into the folder Documents. Only <code>cd</code> brings you back</td></tr><tr><td><code>df -h /</code></td><td>how full your disk is</td></tr><tr><td><code>lsblk</code></td><td>all disks and their parts</td></tr><tr><td><code>ip -br address</code></td><td>your network, and your address in it</td></tr><tr><td><code>btop</code></td><td>which program keeps the Mac busy. Press Q to leave</td></tr><tr><td><code>fastfetch</code></td><td>a summary of your Mac</td></tr></tbody></table></div>
+<ul><li>
+<p><code>sudo</code> in front of a line means: do this as the administrator. It asks for your password. You see nothing while you type it, not even dots. That is normal.</p>
+</li><li>
+<p>Ctrl C stops something. Q leaves a long text.</p>
+</li><li>
+<p>Do not paste a line with <code>sudo</code> that you do not understand. The administrator can also erase a disk. Ask first.</p>
+</li></ul>
+<p>A good book to learn more is <a href="https://linuxcommand.org/tlcl.php">The Linux Command Line</a> by William Shotts.</p>
+</section>
+<section id="when-something-goes-wrong"><h2><a href="#when-something-goes-wrong">When something goes wrong</a></h2>
+<p>Restart once, and write down what you did just before it happened. That helps more often than anything else.</p>
+<h3 id="the-picture-stays-black-or-looks-wrong">The picture stays black or looks wrong</h3>
+<p>Restart and hold the down arrow after the start sound. The start menu then stays, instead of going on after one second. Choose <b>Safe graphics, if the screen stays black</b>. It is slow, but you can work.</p>
+<h3 id="a-folder-with-a-question-mark">A folder with a question mark</h3>
+<p>The Mac does not know which disk to start from, for example after you cleared its PRAM. Hold Option (⌥) at the start and choose AnodizedOS. Does nothing happen then, as on a G5 of 2003? Start from our DVD (hold C), choose <b>Try AnodizedOS</b> and paste this line in the <b>Terminal</b>. It is for a disk in the upper bay. Then restart:</p>
+<pre class="code" tabindex="0">sudo nvsetenv boot-device &#x27;hd:2,\System\Library\CoreServices\grub.elf&#x27;</pre>
+<h3 id="it-does-not-start-after-an-update">It does not start after an update</h3>
+<p>Choose <b>Previous kernel, if the new one does not start</b> in the same menu. It is there once the kernel has been updated.</p>
+<h3 id="3d-is-off">3D is off</h3>
+<p>Open <b>Graphics Card</b>. It says what is wrong and what you can do.</p>
+<h3 id="no-internet">No internet</h3>
+<p>With a cable: try another cable, and restart your router. With AirPort: the card needs a file from Broadcom that we may not include. Connect a network cable once, open <b>First Steps</b> and click Fetch at AirPort.</p>
+<h3 id="no-sound">No sound</h3>
+<p>Click the speaker in the bar and choose another output.</p>
+<h3 id="a-program-hangs">A program hangs</h3>
+<p>Press ⌘ ⌥ Esc and click its window. It closes at once, so what you did not save is lost.</p>
+<h3 id="look-for-the-reason-yourself">Look for the reason yourself</h3>
+<p>Type one of these lines in the <b>Terminal</b>:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Type</th><th scope="col">What it shows</th></tr></thead><tbody><tr><td><code>sudo dmesg | tail -50</code></td><td>the last messages of the kernel: disks, USB, the graphics card</td></tr><tr><td><code>sudo journalctl -b -p err</code></td><td>the errors since the Mac started</td></tr><tr><td><code>sudo journalctl -b -1 -p err</code></td><td>the errors of the time before, for when you had to restart</td></tr><tr><td><code>systemctl --failed</code></td><td>parts of the system that did not start. "0 loaded units" is good</td></tr></tbody></table></div>
+<p>Not every red line is a problem. Look for one that came at the moment it went wrong, and put that line in your question.</p>
+</section>
+<section id="ask-for-help"><h2><a href="#ask-for-help">Ask for help</a></h2>
+<p>Tell which Mac and which graphics card you have, what you did, what you saw, and whether it happens every time. A photo of the screen is fine.</p>
+<ul><li>
+<p>Open <b>About This Mac</b> and click Copy Summary. You get a short text about your Mac, without serial numbers or names, to paste in your question.</p>
+</li><li>
+<p>Ask it in <a href="https://forums.macrumors.com/threads/2497474/">the topic on MacRumors</a>, <a href="https://github.com/firehawk-86/anodizedos/issues">on GitHub</a>.</p>
+</li><li>
+<p>Did somebody ask for more? <b>Create Report</b> puts the logs and the facts about your Mac in one file in your home folder. Serial numbers and names are taken out, but read it through before you share it.</p>
+</li></ul>
+</section>
+<section id="what-does-not-work"><h2><a href="#what-does-not-work">What does not work</a></h2>
+<ul><li>
+<p>Ordinary sleep, where the Mac stays on quietly. There is hibernation instead: it keeps everything that is open on the disk and switches the Mac off. Press the power button and you go on where you were. Switch it on in <b>First Steps</b>, after that it is in the A menu. It is new and tried on one Mac, so save your work before the first time.</p>
+</li><li>
+<p>Netflix and Spotify in the browser, and other sites with copy protection. There is no official module for this processor.</p>
+</li><li>
+<p>AirPort, until you have fetched its file once. See "No internet" in <a href="#when-something-goes-wrong">When something goes wrong</a>.</p>
+</li></ul></section>
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="onder">
+    <ul><li><a href="https://github.com/firehawk-86/anodizedos">Código fuente</a></li><li><a href="../guide/">Guía</a></li><li><a href="../whats-new/">Todas las versiones</a></li><li><a href="https://github.com/firehawk-86/anodizedos/issues">Informar de un problema</a></li><li><a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">Tema en MacRumors</a></li><li><a href="https://www.youtube.com/@AnodizedOS">YouTube</a></li></ul>
+    <p>Construido sobre <a href="https://www.ports.debian.org/">Debian Ports</a> para PowerPC de 64 bits, con el escritorio Xfce. Gracias a runlevel5/firefox-ppc64, Olsro/powervlc, el proyecto G4 Linux y Vince Liuice. Nuestros scripts son MIT, los cambios del kernel GPL-2.0, los del navegador MPL-2.0.</p>
+    <p>Foto del G5 abierto: Bernie Kohl, CC0; los colores anodizados son nuestros. La página que se ve en el navegador es <a href="https://en.wikipedia.org/wiki/Power_Mac_G5">Power Mac G5</a> en Wikipedia, CC BY-SA 4.0. Tipografía: Special Gothic, OFL.</p>
+    <p>AnodizedOS no está hecho ni respaldado por Apple, Mozilla, Debian, AMD, NVIDIA, Anthropic, Tailscale, id Software ni Wikipedia. Power Mac es una marca de Apple, Firefox de Mozilla, Debian de Software in the Public Interest, Inc.</p>
+    <p>Esta página la ha traducido una IA y ningún hablante nativo la ha revisado todavía. ¿Has visto un error? <a href="https://github.com/firehawk-86/anodizedos/issues">Avísame</a>.</p>
+  </div>
+</footer>
+<script>window.T={};window.R="../../";window.L="es";window.B="guide/"</script>
+<script src="../../pagina.js?acce5f85"></script>
+</body>
+</html>

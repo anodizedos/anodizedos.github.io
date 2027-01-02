@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wat is er nieuw in AnodizedOS</title>
+<meta name="description" content="Alle versies van AnodizedOS, het Linux-bureaublad voor de Power Mac G5, en wat er per versie veranderd is.">
+<link rel="canonical" href="https://anodizedos.github.io/nl/whats-new/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anodizedos.github.io/nl/whats-new/"><meta property="og:locale" content="nl_NL"><meta property="og:image" content="https://anodizedos.github.io/img/deel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Wat is er nieuw in AnodizedOS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Wat is er nieuw in AnodizedOS"><meta property="og:description" content="Alle versies van AnodizedOS, het Linux-bureaublad voor de Power Mac G5, en wat er per versie veranderd is.">
+<link rel="icon" href="../../img/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anodizedos.github.io/whats-new/"><link rel="alternate" hreflang="nl" href="https://anodizedos.github.io/nl/whats-new/"><link rel="alternate" hreflang="de" href="https://anodizedos.github.io/de/whats-new/"><link rel="alternate" hreflang="fr" href="https://anodizedos.github.io/fr/whats-new/"><link rel="alternate" hreflang="es" href="https://anodizedos.github.io/es/whats-new/"><link rel="alternate" hreflang="ja" href="https://anodizedos.github.io/ja/whats-new/"><link rel="alternate" hreflang="x-default" href="https://anodizedos.github.io/whats-new/">
+<link rel="preload" href="../../fonts/special-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var s;try{s=localStorage.getItem('look')}catch(e){}d.dataset.look=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="../../stijl.css?acce5f85">
+</head>
+<body>
+<a class="sla-over" href="#inhoud">Direct naar de tekst</a>
+<header class="balk">
+  <a class="merk" href="../#top" aria-label="AnodizedOS"><svg viewBox="36 40 184 176" aria-hidden="true"><path fill-rule="evenodd" d="M109 46H147L215 210H169L128 108L87 210H41z"/><path d="M140.9 140L155.4 176H120z"/></svg><span>AnodizedOS</span></a>
+  <nav id="pagina" aria-label="Voorpagina"><a href="../#desktop">Bureaublad</a><a href="../#mac">Jouw Mac</a><a href="../#install">Installeren</a><a href="../#about">Over</a><a href="../guide/">Handleiding</a><a href="./" aria-current="page">Wat is er nieuw</a><a class="buiten" href="https://github.com/firehawk-86/anodizedos">GitHub</a></nav>
+  <div class="rechts">
+    <label class="taal"><span class="alleen-voorlezen">Taal</span><select id="taal"><option value="en" lang="en">English</option><option value="nl" lang="nl" selected>Nederlands</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ja" lang="ja">日本語</option></select></label>
+    <button class="maan" id="look" type="button" aria-label="Licht of donker" title="Licht of donker"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor"/></svg></button>
+    <button class="maan menu" id="menu" type="button" aria-label="Voorpagina" aria-expanded="false" aria-controls="pagina"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 6.5h15M2.5 13.5h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="inhoud" class="nieuws">
+<div class="kop"><h1>Wat is er nieuw</h1><p class="intro">Heb je AnodizedOS al? Dan hoef je het niet opnieuw te installeren. Open Programma's en updates en start daarna opnieuw op.</p><p class="klein">De tekst per versie is in het Engels.</p></div>
+<article class="versie" id="v1.1.33">
+  <div class="nummer"><h2><a href="#v1.1.33">1.1.33</a></h2><p><time datetime="2027-01-01">1 januari 2027</time></p><p><a class="knop" href="../#install">Haal versie 1.1.33</a></p></div>
+  <div class="nota" lang="en">
+    <h3>Radeon HD 5770</h3>
+    <ul><li>This PC card, from an old Mac Pro or a PC, now works in a Power Mac G5 of late 2005: 3D, films and the desktop, in the x16 slot and in slot 3. Linux drew wrong colours with it on a PowerPC, and in the x16 slot it stopped the Mac. Tried on one Mac (Dual Core 2.0) with one card.</li><li>The card decodes H.264 films itself, up to 2048x1152: a 1080p film takes 5 to 8% of both processors in mpv. 4K is still done by the processors, and that is too much for them.</li><li>Anode draws its pages with this card, and scrolls with about 56 pictures a second.</li><li>A PC card shows nothing before Linux starts: no Option screen and no start menu. Keep your Mac card, for when you need those.</li><li><b>Have you updated, and do you want to use only this card?</b> Leave the card of the Mac in, and put the new one beside it. Open <i>Graphics Card</i> in the menu and choose <i>Prepare</i>. Only then take the old card out: without it the Mac stops at a black screen. AnodizedOS gives a notice about this. A new installation is ready at once.</li></ul>
+    <h3>Faster windows</h3>
+    <ul><li>Opening a window of Files from the desktop takes less work: on my Mac a quarter less processor time, and it is ready in 0.58 instead of 0.68 seconds. The theme faded everything in a window each time it came to the front, and the whole desktop was drawn again five to seven times with it.</li><li>The wallpaper now stays on the graphics card. It was sent there again with every drawing of the desktop, 9 MB each time on a screen of 1920x1200.</li></ul>
+    <h3>Wallpaper</h3>
+    <ul><li>The login screen now shows the wallpaper you chose in <i>Appearance</i>, also when it is a picture of your own. It was always ours.</li><li>A wallpaper set with the right mouse button in Files was gone after the next login. It stays now.</li></ul>
+    <h3>Discs</h3>
+    <ul><li>Some older Mac discs, from the time of Mac OS 9 and before, showed an icon in 1.1.32 but did not open. They open now. My text of 1.1.32 said that discs made only for the Mac open; for these that was not true yet.</li><li>A rarer kind of Mac disc, with its table written in a different block size, did not show up at all. It does now.</li><li>An open tray of the DVD drive now stays open until you press the eject key. It used to close by itself as soon as a program looked at the drive, sometimes while you were putting a disc in.</li></ul>
+    <h3>Files</h3>
+    <ul><li><i>Remember forever</i>, when you open a server with a password in Files, now really remembers it. Before, the password was asked again every time. It is kept locked and opens with your login. If you log in without typing a password, you are asked for it the first time a stored one is needed.</li><li>Chosen files are easy to read now. In the light look the names were dark on blue, and in a window that is not the active one you could not see what was chosen. In the dark look the folders turned almost black there.</li></ul>
+    <h3>Power Mac G5 of 2003 and 2004</h3>
+    <ul><li>On a Power Mac G5 of 2003 the installed disk did not start: a folder with a question mark. The installer now saves the setting that works there, for a disk in the upper bay. Many thanks to Retro Mike on MacRumors, who found this and tried every step. Choosing our disk in the Option screen does not work on that Mac yet.</li><li>The temperature of the processor was missing in <i>Copy Summary</i>, in the greeting of the Terminal and in the installer. These Macs give their sensor another name.</li></ul>
+    <h3>Start menu</h3>
+    <ul><li>Nothing under <i>More options</i> worked, on the disk, the stick and the DVD: "you need to load the kernel first". Now they all start. Found by Retro Mike too.</li></ul>
+    <h3>Programs</h3>
+    <ul><li><b>Audacity</b>, to record and edit sound, is in <i>Programs and Updates</i>: version 3.7.8. Debian has had no working Audacity for this kind of processor since 2020, so this one has repairs of our own. Projects go to and from a PC. Thanks to superattilius on MacRumors, who asked for it.</li><li>A new installation no longer has Audacious: Gapless plays your music, and two players were one too many. Do you have it already? It stays. Do you want it? Search for it in <i>Programs and Updates</i>.</li></ul>
+    <h3>Security</h3>
+    <ul><li>Newer <code>perl</code>, <code>libicu</code> and <code>rsync</code> from Debian, with their security repairs.</li></ul>
+    <h3>Help</h3>
+    <ul><li>The handbook is also on the website now, with a part about making the stick and installing: https://anodizedos.github.io/guide/</li></ul>
+  </div>
+</article>
+<article class="versie" id="v1.1.32">
+  <div class="nummer"><h2><a href="#v1.1.32">1.1.32</a></h2><p><time datetime="2026-12-31">31 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>Discs</h3>
+    <ul><li>CDs and DVDs that were made only for the Mac, like many games of that time, now show up on the desktop and open. Before, nothing appeared. Tried on a Quad with a DVD from Apple. Thanks to Jan (thafaker) on MacRumors for finding it.</li><li>Such a disc always opens read-only, so nothing on a rewritable disc can change by accident.</li><li>A second double click while a disc is still opening no longer gives the message <i>Mount Failed</i>.</li></ul>
+    <h3>Start</h3>
+    <ul><li>The start file is packed in a way that a G5 unpacks faster: half a second instead of two and a half on my dual-core 2.0. On the whole start, about a minute, it saves about one second.</li><li>On an installed Mac the start menu waits one second instead of three. Do you need it, for <i>Safe graphics</i> or the previous kernel? Hold the down arrow after the start sound and it stays. The stick and the DVD still count to three.</li><li>On the USB stick there is less to read before the logo appears.</li><li>Two disks in the Mac: for one owner AnodizedOS on the second one did not start while Mac OS X was on the first. A new start line repairs it on that Mac, and my own G5 starts with it from both bays. Many thanks to Jan (thafaker) for finding the line and testing it. Did you install before this version, and do you have this problem? The update alone does not repair it: see <i>Two hard disks</i> in Help.</li><li>Hold Option at the start and the name <i>AnodizedOS</i> is under our picture now. This is for a new installation and for the stick.</li><li>At an update the new start file is checked before it takes the place of the old one. If it is not good, the old one stays.</li></ul>
+    <h3>Pictures of the screen</h3>
+    <ul><li>Print Screen now takes a picture of the screen. On an Apple keyboard that is F13, on the same spot. The screen stands still: drag over a part, click a window, or click beside it for everything. Esc if you change your mind.</li><li>The picture is saved in <i>Pictures</i> and is on the clipboard right away, so you can paste it. A message lets you open it.</li><li>⌘ ⇧ 4 does the same, and ⌘ ⇧ 3 takes the whole screen at once, as on a Mac.</li></ul>
+    <h3>Help</h3>
+    <ul><li><i>Help</i> in the A menu is a window of its own now, instead of a page in the browser. It opens in less than two seconds on my G5; the browser alone took about five.</li><li>It has more in it: the first steps, keys, disks, films, the Terminal, and what to do when something goes wrong. You can search in it, and the names of our programs open them.</li><li>The keys are shown for an Apple keyboard or for a Windows keyboard.</li></ul>
+    <h3>Repaired</h3>
+    <ul><li>VLC, the mail program and the network settings were always in English, whatever language you chose. They are translated now.</li><li>Sound over Bluetooth, films on a Windows share in VLC and scanners on the network were missing a part. They have it now. I could not try these with real devices yet.</li><li><code>ping</code> works without <code>sudo</code>, and Debian's own safety settings for the kernel are on.</li><li>When you search for a program with F4 and nothing is found, Enter opens the full search with your word, settings too. Before, you got an error in English.</li><li><i>First Steps</i> opens faster: two seconds the first time, on my G5.</li><li>After a game that makes the screen smaller, the icons on the desktop return to their own place.</li><li>Two windows that could not do anything are out of the menu: <i>Bluetooth Adapters</i> and <i>Colour Profiles</i>.</li></ul>
+    <h3>GeForce cards</h3>
+    <ul><li>Ending or starting a 3D program could stop the whole desktop for good. That is repaired: 360 of 360 tries went well on a GeForce 6600 in a Quad. I could not try another GeForce.</li><li>After a full-screen program, the screensaver or another screen size the desktop could stay black or stand still until you logged in again. That is repaired.</li><li>A 3D game no longer keeps the graphics card to itself, so more of the pictures it draws really reach the screen.</li><li>3D is faster: the card fetches its own drawing data now, and some games, like OpenArena and Doom 3, can use the second processor. OpenArena at 640x400 went from 43 to 77 frames per second on the 6600. A match against computer players at 1024x768 ran at 58 a second on average in my Quad, which runs at half speed, without a seam.</li><li><i>OpenArena</i> from <i>Programs and Updates</i> now takes its lighter way of drawing. Before, a recorded match on my 6600 stopped with <i>Hunk_Alloc failed</i> after more than a minute of loading. Now matches start, and loading took about eight seconds. On a GeForce 6600 choose 1024x768 under <i>Setup</i>, <i>System</i>: the size of a big screen is too much for it.</li><li>On a digital screen that only knows its own size, like an Apple Cinema Display, you can now choose smaller sizes too. A game at 1024x768 fills the height of the screen instead of sitting in a corner.</li></ul>
+    <h3>Known problems</h3>
+    <ul><li><b>Power Mac G5 of 2003, perhaps other early G5s too:</b> after installing, the disk does not start by itself. You see a folder with a question mark, and choosing our A in the Option screen does nothing. Your installation is good, only our start file does not work with the older firmware. To repair it, start from the DVD again (hold C), choose <i>Try AnodizedOS</i>, open the Terminal and paste this:</li></ul>
+    <p><code>sudo nvsetenv boot-device &#x27;hd:2,\System\Library\CoreServices\grub.elf&#x27;</code></p>
+    <p>Then restart without the DVD. This is for a disk in the upper bay. Found and tried by Retro Mike on MacRumors, on a dual 2.0 GHz. The next version does this by itself.</p>
+    <ul><li>A program or game on an old Mac disc does not run by itself: the disc opens and you can copy the files. Doom 3 is the exception, when its own data files are on the disc: open our <i>Doom 3</i>, choose <i>I have the game</i> and point at the disc.</li><li>GeForce 6600 and 6600 LE: heavy games like Doom 3 are still slow: 15 to 20 frames per second at 1024x768 in my Quad at half speed. An owner of a 6600 LE found the desktop slow after Doom 3 until a restart. The repairs in this version may help there; I could only test them on the 6600.</li></ul>
+  </div>
+</article>
+<article class="versie" id="v1.1.31">
+  <div class="nummer"><h2><a href="#v1.1.31">1.1.31</a></h2><p><time datetime="2026-12-31">31 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>Firewall</h3>
+    <ul><li>The firewall has a window of its own: in <i>Settings</i>, or type <i>firewall</i> in the search. It shows whether it is on, and you switch it on or off there. Until now the switch was only in <i>First Steps</i>.</li><li>For a program that must be reached from outside there is a command: <code>sudo anodizedos-firewall allow 8080</code>, and <code>block 8080</code> to close it again.</li><li>A mistake in a rule you wrote yourself no longer keeps the firewall off at the start. The ports you opened with the command stay open, the other rules of your own are left out until the mistake is repaired, and the window says so.</li><li>Printers that only answer to SNMP, mostly older ones, are found again with the firewall on.</li></ul>
+    <h3>Films</h3>
+    <ul><li>On a Radeon X1900 or X1950, films in mpv move more evenly. A film has 24 to 30 pictures a second and the screen shows 60; 3 to 8 in 100 pictures stayed a moment too long or too short, now fewer than 1 in 100. Measured with 1080p films of 24, 25 and 30 pictures a second on my own X1950 XT.</li></ul>
+    <h3>Files</h3>
+    <ul><li>A window of Files that you close is now really gone. Before, it stayed in memory and kept watching its folder, and wrote a line in the log for every new file.</li></ul>
+    <h3>GeForce</h3>
+    <ul><li>Doom 3 has its light back on a GeForce: rooms that were nearly black look the way they should. Doors and walls no longer turn black or red, and nothing flickers.</li><li>With a large game window and little free memory on the card, a GeForce could stop, and the whole desktop with it. That cause is repaired.</li><li>Tested on a GeForce 6600 in a Quad.</li></ul>
+    <h3>Repaired</h3>
+    <ul><li><i>Copy Summary</i> gives the sound output a name you can read.</li></ul>
+    <h3>Known problems</h3>
+    <ul><li>GeForce 6600 and 6600 LE: 3D games are still slow, and an owner of a 6600 LE finds the desktop slow after Doom 3 until a restart. That is being worked on.</li><li>GeForce: a fault in the kernel can stop the screen when a 3D program is ended in the middle of drawing. I did not see it with this version in 150 tries, only with a trial of the next one. If it happens, the Mac itself goes on and can be reached with SSH; a restart brings the screen back. Versions 1.1.29 and 1.1.30 have the same fault. A repair is being worked on.</li></ul>
+  </div>
+</article>
+<article class="versie" id="v1.1.30">
+  <div class="nummer"><h2><a href="#v1.1.30">1.1.30</a></h2><p><time datetime="2026-12-30">30 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>Programs open faster</h3>
+    <ul><li>The first time after a start, Anode opens in about 5 seconds instead of 7 on my G5, and Writer in 2.5 instead of 5. While the login screen is waiting for you, the Mac already reads the desktop, Anode and Writer into memory. It uses at most half of the free memory, and gives it back when a program needs it. Measured with an SSD; not tried yet with a hard disk.</li><li>Most other programs open 8 to 16% faster: the text editor, the calculator, the PDF reader and <i>Settings</i>. Two parts that all of them use (GLib and GTK) made the processor wait where that was not needed.</li></ul>
+    <h3>Firewall</h3>
+    <ul><li>New: what nobody asked for from outside stays out. Remote login, Tailscale and finding other computers on your network keep working. It is on in a new installation. After an update it is off, and <i>First Steps</i> has the switch.</li></ul>
+    <h3>Asking for help</h3>
+    <ul><li><i>About This Mac</i> has a button <i>Copy Summary</i>: a short text about your Mac and what works, to paste on a forum, on Reddit or in a mail. There is no name, serial number or address in it, and nothing is sent by itself.</li><li><i>Create Report</i> now also leaves out the names of wireless networks, Bluetooth devices, servers and shared folders.</li></ul>
+    <h3>Safer</h3>
+    <ul><li>Programs in a network folder can never get the rights of the administrator on your Mac.</li><li>The packages of Debian come over https. If the date of your Mac is wrong, for instance because its clock battery is empty, <i>Programs and Updates</i> now says so in plain words.</li></ul>
+    <h3>Repaired</h3>
+    <ul><li>A Radeon X1950 no longer falls back to the clocks of its ROM, and the desktop no longer to safe graphics, after one quick restart.</li><li>A USB device that answers slowly, such as a Cinema Display, holds up the start for a second at most.</li><li><i>Connect to Server</i> opens folders with spaces in their name, and two servers that both have a folder with the same name.</li><li>Loose pictures in your Pictures folder can be the wallpaper, .jpeg files too.</li></ul>
+    <h3>Known problem</h3>
+    <ul><li>GeForce 6600 LE: the desktop and films are fine, but another owner finds 3D games far too slow (the Doom 3 demo: 1 picture a second or less). That is being looked into for a later version.</li></ul>
+  </div>
+</article>
+<article class="versie" id="v1.1.29">
+  <div class="nummer"><h2><a href="#v1.1.29">1.1.29</a></h2><p><time datetime="2026-12-30">30 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>The browser</h3>
+    <ul><li>Scrolling is smoother. On my G5 Wikipedia went from 32 to 48 pictures a second and nu.nl from 8 to 25, with less work for the processor. On Radeon X1900 and X1950 cards the video card now joins the pieces of a page; other cards gain a part of it.</li><li>Things on a page that move all the time stand still, so a page that is just open leaves the processor alone. Smooth scrolling stays.</li><li>Loading a page is not much faster yet. That is mostly the scripts of the page, on a processor from 2005.</li></ul>
+    <h3>AirPort</h3>
+    <ul><li><i>First Steps</i> has a button for the AirPort card. It fetches the file the card needs from Broadcom, which we may not pass on. The Mac needs a network cable for that once. Tested without a real card: please <a href="https://github.com/firehawk-86/anodizedos/issues">tell us</a> how it goes.</li></ul>
+    <h3>Radeon X1950 XT with a Mac ROM</h3>
+    <ul><li>The card can run at 900 MHz memory and 574 MHz engine instead of the 600 and 503 of the ROM. On my card Doom 3 went from 41.5 to 47 pictures a second while walking, and 60 of 60 starts were good, at 52 degrees. It is off by default, because it was tried on one card. To try it: put <code>options radeon x1950=1</code> in <code>/etc/modprobe.d/x1950.conf</code> and restart. If a start does not reach the desktop, the next one uses the clocks of the ROM again by itself. A restart within a minute after a start is taken for such a failure too; to try again, remove <code>/var/lib/anodizedos/x1950-uit</code> and restart. If the picture stops later, in a game for instance, remove that line. Save your work first, and please tell us how it goes.</li></ul>
+    <h3>Hibernation, to try out</h3>
+    <ul><li>A switch in <i>First Steps</i>, off by default. <i>Hibernate</i> in the A menu then keeps everything that is open on the disk and switches the Mac off; at the next start you go on where you were. Tried on one Mac so far, a dual-core 2.0, with a Radeon X1950 XT and with a GeForce 6600 LE. For the GeForce 6 and 7 the Linux driver did not keep the card's own tables, so the picture was lost after waking; that is repaired here. Save your work before the first time.</li></ul>
+    <h3>Also</h3>
+    <ul><li>Security repairs for remote login (OpenSSH 10.7) and wireless networks (wpa_supplicant).</li><li>The pointer that shows a program is starting is the coloured wheel again; on a fast Mac it could be a small black and white picture from 1998.</li><li>Cathode says why 1080p is grey: some films have it only at 60 pictures a second, too heavy for a G5.</li></ul>
+  </div>
+</article>
+<article class="versie" id="v1.1.28">
+  <div class="nummer"><h2><a href="#v1.1.28">1.1.28</a></h2><p><time datetime="2026-12-29">29 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>Radeon cards</h3>
+    <ul><li>Fixed: coloured noise in part of the textures, most visible in Doom 3. A piece of the card's memory kept turning bytes around after the boot screen had left it. On my G5 all 4153 textures of the test are right now.</li><li>A Radeon X1950 XT for the PC that was flashed with a Mac ROM ran with half of its memory. It now gets all of its 512 MB. The memory is tested at every start; if something is wrong, it stays at 256 MB, and after a start that does not reach the desktop this is switched off. The clocks stay as the Mac ROM sets them: the memory also ran at the 900 MHz of the PC version, but then the Mac sometimes hung when a game started, so that has to wait. Tried on one card so far, mine. Do you have one too? Please <a href="https://github.com/firehawk-86/anodizedos/issues">tell us</a> how it goes. To switch it off, add <code>radeon.vram512=0</code> to the start line.</li></ul>
+    <h3>Logging in</h3>
+    <ul><li>The screen no longer turns black between the login screen and the desktop: the wallpaper stays until everything is there.</li><li>At the first login of the morning or the evening, the wallpaper, the bar and the dock come in the right look at once, instead of changing after some seconds.</li><li>The login screen switches the monitor off after ten minutes. Before, it stayed on for ever.</li></ul>
+    <h3>Started from a stick or DVD</h3>
+    <ul><li>The wallpaper is there almost at once, before the dock and the bar. It used to come last, on a black screen.</li><li>A Mac with less than 4 GB gets compressed memory while it runs from the stick.</li></ul>
+    <h3>Macs with little memory</h3>
+    <ul><li>Memory that is not used for a while is compressed before anything goes to the disk.</li><li>The desktop and the file window start fewer programs in the background.</li></ul>
+    <h3>Also</h3>
+    <ul><li>Text and scaled pictures are drawn faster by the processor, and the terminal no longer redraws its whole window for every letter you type. Both come from the <a href="https://github.com/G4-Linux/G4-Linux">G4 Linux</a> project.</li><li>Doom 3 (if you installed it): the first start chooses high quality, no longer ultra.</li><li><i>About This Mac</i> shows the highest speed of the processor, also while it is running slower.</li><li><i>First Steps</i> follows when you change between light and dark somewhere else.</li><li>The tip of the bell no longer lies over the list of messages.</li><li>In an emulator on a slow computer the login screen sometimes did not come.</li><li>The small picture of Cathode was a solid block in some places.</li></ul>
+    <p>Not in this version: sleep. A Power Mac G5 cannot sleep under Linux; saving the memory to disk and switching off is being worked on.</p>
+  </div>
+</article>
+<article class="versie" id="v1.1.27">
+  <div class="nummer"><h2><a href="#v1.1.27">1.1.27</a></h2><p><time datetime="2026-12-28">28 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>Meet the G5 family</h3>
+    <p>Every kind of G5 now has a figure of its own, and so has every kind of graphics card: thirteen samurai animals in the armour of the Power Mac. AnodizedOS looks which processor and card are in your Mac and shows you the two that belong together.</p>
+    <ul><li><i>About This Mac</i> shows your pair beside the logo, and a new terminal greets you with the two of them.</li><li>Your pair as a wallpaper, in light and dark: from the message at your first login, or later in <i>First Steps</i> or <i>Appearance</i>. Your wallpaper only changes if you ask for it. There are also four group portraits.</li><li>Another graphics card in your Mac? After you log in, it introduces the new one.</li><li><b>Not your thing? One switch turns all of it off:</b> in the installer, before the first start, or later in <i>First Steps</i> or <i>Appearance</i>.</li></ul>
+    <p>Which figure you get depends on the numbers of the card. Seen on real Macs so far: the Dual Core with a Radeon X1900, and the Quad with a GeForce 6600. Do you get the wrong one, or none? Please <a href="https://github.com/firehawk-86/anodizedos/issues">tell us</a>, with the name of your card.</p>
+    <h3>The bar</h3>
+    <ul><li>A bell to read messages back: the last ones with their whole text and the time, and a dot when something is new. Click a message to open the program that sent it. <i>Do not disturb</i> is there too.</li><li>Date, time and weather stand in the middle of the screen. Want it otherwise? Right-click an empty stretch of the bar, choose <i>Arrange the bar…</i> and drag each part to the left, the middle or the right. If you changed the order before, the update leaves it as it is and only adds the bell.</li></ul>
+    <h3>Updates</h3>
+    <ul><li>An important update turns the arrow in the bar red, and a message says why it should not wait. All others keep the white arrow.</li><li>A new page for updates: the system, your programs and the small parts apart, with the old and the new version, and a button to restart afterwards. Still nothing is installed until you say so.</li><li>Updates never go back to an older version any more.</li></ul>
+    <h3>Tailscale, if you want it</h3>
+    <p><a href="https://tailscale.com">Tailscale</a> connects your own computers and phone with each other, wherever you are, without opening anything in your router. It did not exist for this processor; this is our own build. It is not installed by itself: open <i>Programs and Updates</i>, choose <i>Internet</i>, then <i>Tailscale</i>. You need an account with Tailscale. On my G5 it carries about 350 Mbit/s over a gigabit network, and it asks nothing of the processor while nothing is sent.</p>
+    <h3>Also</h3>
+    <ul><li>Fixed: a program, Files for example, could close by itself when you let go of something you dragged. It was a mistake in the libXi library that only shows on this kind of processor. (Already repaired if you updated 1.0.26 since 28 December.)</li><li>A right click on the desktop, then <i>Desktop Settings</i>, opens <i>Appearance</i>. The settings for the icons are behind a button there.</li><li>Fixed: in <i>Settings</i>, nothing happened when you clicked <i>Desktop</i>, <i>Windows</i>, <i>Windows: More Options</i>, <i>Workspaces</i> or <i>Login and Startup</i>. They open now.</li><li>LibreOffice in dark mode: bold, italic, underline and many other buttons were nearly invisible, black on dark grey. They are white now. A document that is open changes along when you switch between light and dark. The tip of the day is gone, and a new account no longer gets a welcome window first.</li><li>The Applications menu no longer starts with two loose lines.</li></ul>
+    <p>Not in this version: sleep. A Power Mac G5 cannot sleep under Linux; saving the memory to disk and switching off is being worked on.</p>
+  </div>
+</article>
+<article class="versie" id="v1.0.26">
+  <div class="nummer"><h2><a href="#v1.0.26">1.0.26</a></h2><p><time datetime="2026-12-28">28 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <h3>NVIDIA cards (GeForce 6600 LE and family)</h3>
+    <ul><li>No more stripes or a garbled picture at start-up, at the login screen and after logging in. This fault was in 1.0.25.</li><li>The meter in the bar now also shows how busy an NVIDIA card is.</li></ul>
+    <h3>Start-up</h3>
+    <ul><li>The boot picture stays until the login screen on ATI cards.</li><li>The login screen comes a little earlier.</li></ul>
+    <h3>Desktop</h3>
+    <ul><li>The small window of the volume keys fits the rest of the desktop, and the eject key now shows what it does.</li><li>The house in the address bar of Files is visible again after switching between light and dark.</li><li>The screen really goes off now after the screensaver, on ATI and NVIDIA.</li></ul>
+    <h3>Installer</h3>
+    <ul><li>New design, and copying starts right after the disk is erased while you answer the other questions.</li><li>Typing in the list of time zones searches.</li></ul>
+    <h3>Cathode</h3>
+    <ul><li>Comments beside the film, with replies.</li><li>A film never goes on without its window.</li></ul>
+    <h3>Also</h3>
+    <ul><li>23 small updates from Debian, OpenSSH, GnuPG and SDL among them.</li></ul>
+    <p>Not in this version: sleep. A Power Mac G5 cannot sleep under Linux; saving the memory to disk and switching off is being worked on.</p>
+  </div>
+</article>
+<article class="versie" id="v1.0.25">
+  <div class="nummer"><h2><a href="#v1.0.25">1.0.25</a></h2><p><time datetime="2026-12-27">27 december 2026</time></p></div>
+  <div class="nota" lang="en">
+    <p><b>Test version.</b> The first public version of AnodizedOS: a desktop system for the Power Mac G5, based on Debian. It is made for and tested on one machine, a Power Mac G5 Dual Core 2.0 (PowerMac11,2) with a Radeon X1900 and with a GeForce 6600 LE.</p>
+  </div>
+</article>
+<p class="alles"><a href="https://github.com/firehawk-86/anodizedos/releases">Alle downloads op GitHub</a></p>
+</main>
+
+<footer>
+  <div class="onder">
+    <ul><li><a href="https://github.com/firehawk-86/anodizedos">Broncode</a></li><li><a href="../guide/">Handleiding</a></li><li><a href="../whats-new/">Alle versies</a></li><li><a href="https://github.com/firehawk-86/anodizedos/issues">Probleem melden</a></li><li><a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">Topic op MacRumors</a></li><li><a href="https://www.youtube.com/@AnodizedOS">YouTube</a></li></ul>
+    <p>Gebouwd op <a href="https://www.ports.debian.org/">Debian Ports</a> voor 64-bits PowerPC, met Xfce als bureaublad. Met dank aan runlevel5/firefox-ppc64, Olsro/powervlc, het project G4 Linux en Vince Liuice. Onze scripts zijn MIT, de wijzigingen aan de kernel GPL-2.0, die aan de browser MPL-2.0.</p>
+    <p>Foto van de open G5: Bernie Kohl, CC0; de geanodiseerde kleuren zijn van ons. De pagina in de browser is <a href="https://en.wikipedia.org/wiki/Power_Mac_G5">Power Mac G5</a> op Wikipedia, CC BY-SA 4.0. Lettertype: Special Gothic, OFL.</p>
+    <p>AnodizedOS is niet gemaakt of goedgekeurd door Apple, Mozilla, Debian, AMD, NVIDIA, Anthropic, Tailscale, id Software of Wikipedia. Power Mac is een merk van Apple, Firefox van Mozilla, Debian van Software in the Public Interest, Inc.</p>
+  </div>
+</footer>
+<script>window.T={};window.R="../../";window.L="nl";window.B="whats-new/"</script>
+<script src="../../pagina.js?acce5f85"></script>
+</body>
+</html>

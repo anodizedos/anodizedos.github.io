@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AnodizedOS, a current desktop for the Power Mac G5</title>
+<meta name="description" content="A desktop system for the Power Mac G5, based on Debian Linux: a current browser, 3D on the Radeon X1900 and an installer that asks one question at a time.">
+<link rel="canonical" href="https://anodizedos.github.io/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:url" content="https://anodizedos.github.io/"><meta property="og:locale" content="en_GB"><meta property="og:image" content="https://anodizedos.github.io/img/deel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AnodizedOS, a current desktop for the Power Mac G5">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="AnodizedOS, a current desktop for the Power Mac G5"><meta property="og:description" content="A desktop system for the Power Mac G5, based on Debian Linux: a current browser, 3D on the Radeon X1900 and an installer that asks one question at a time.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anodizedos.github.io/"><link rel="alternate" hreflang="nl" href="https://anodizedos.github.io/nl/"><link rel="alternate" hreflang="de" href="https://anodizedos.github.io/de/"><link rel="alternate" hreflang="fr" href="https://anodizedos.github.io/fr/"><link rel="alternate" hreflang="es" href="https://anodizedos.github.io/es/"><link rel="alternate" hreflang="ja" href="https://anodizedos.github.io/ja/"><link rel="alternate" hreflang="x-default" href="https://anodizedos.github.io/">
+<link rel="preload" href="fonts/special-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var s;try{s=localStorage.getItem('look')}catch(e){}d.dataset.look=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="stijl.css?acce5f85">
+</head>
+<body>
+<a class="sla-over" href="#inhoud">Skip to the text</a>
+<header class="balk">
+  <a class="merk" href="#top" aria-label="AnodizedOS"><svg viewBox="36 40 184 176" aria-hidden="true"><path fill-rule="evenodd" d="M109 46H147L215 210H169L128 108L87 210H41z"/><path d="M140.9 140L155.4 176H120z"/></svg><span>AnodizedOS</span></a>
+  <nav id="pagina" aria-label="On this page"><a href="#desktop">Desktop</a><a href="#mac">Your Mac</a><a href="#install">Install</a><a href="#about">About</a><a href="guide/">Guide</a><a href="whats-new/">What's new</a><a class="buiten" href="https://github.com/firehawk-86/anodizedos">GitHub</a></nav>
+  <div class="rechts">
+    <label class="taal"><span class="alleen-voorlezen">Language</span><select id="taal"><option value="en" lang="en" selected>English</option><option value="nl" lang="nl">Nederlands</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="ja" lang="ja">日本語</option></select></label>
+    <button class="maan" id="look" type="button" aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor"/></svg></button>
+    <button class="maan menu" id="menu" type="button" aria-label="On this page" aria-expanded="false" aria-controls="pagina"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 6.5h15M2.5 13.5h15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="inhoud">
+<section class="kast" id="top">
+  <div class="toneel" data-stop="start">
+    <div class="machine" role="img" aria-label="A Power Mac G5 from late 2005 with its side open, seen straight from the side. The metal cover over the processors has an anodised colour.">
+      <img class="foto" src="img/g5/open-1280.webp" srcset="img/g5/open-1280.webp 1280w, img/g5/open-2400.webp 2400w" sizes="(max-width: 860px) 160vw, 110vw" width="1280" height="1532" alt="" fetchpriority="high">
+      <img class="laag" data-laag="cpu-red" data-src="img/g5/cpu-red.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-copper" data-src="img/g5/cpu-copper.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-gold" data-src="img/g5/cpu-gold.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-green" data-src="img/g5/cpu-green.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-teal" data-src="img/g5/cpu-teal.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-blue" data-src="img/g5/cpu-blue.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="cpu-violet" data-src="img/g5/cpu-violet.webp" alt="" style="left:41.165%;top:46.3223%;width:46.8285%;height:31.6117%"><img class="laag" data-laag="gpu" data-src="img/g5/gpu.webp" alt="" style="left:61.7799%;top:37.4256%;width:22.7184%;height:5.0297%"><img class="laag" data-laag="fan" data-src="img/g5/fan.webp" alt="" style="left:12.0065%;top:31.9362%;width:10.2265%;height:14.0887%"><img class="laag" data-laag="disk" data-src="img/g5/disk.webp" alt="" style="left:9.1586%;top:22.1201%;width:37.6375%;height:7.139%">
+    </div>
+  </div>
+  <div class="verhaal">
+    <article class="opening" data-stop="start">
+      <h1>A current desktop for your Power Mac G5</h1>
+      <p class="intro">AnodizedOS is based on Debian Linux. It gives a Mac from 2005 a browser of today, 3D on its Radeon X1900 and films in 1080p.</p>
+      <p class="knoppen"><a class="knop" href="#install">Get version 1.1.33</a><a class="tekstlink" href="#mac">Will it run on my Mac?</a></p>
+      <fieldset class="stalen"><legend>Anodise it yourself</legend><div><button type="button" class="staal" value="red" style="--k:#CF2B3A" aria-label="Red" title="Red" aria-pressed="false"></button><button type="button" class="staal" value="copper" style="--k:#E0702A" aria-label="Copper" title="Copper" aria-pressed="false"></button><button type="button" class="staal" value="gold" style="--k:#DFA22B" aria-label="Gold" title="Gold" aria-pressed="false"></button><button type="button" class="staal" value="green" style="--k:#3F9F63" aria-label="Green" title="Green" aria-pressed="false"></button><button type="button" class="staal" value="teal" style="--k:#1C9A92" aria-label="Teal" title="Teal" aria-pressed="false"></button><button type="button" class="staal" value="blue" style="--k:#2F74C8" aria-label="Blue" title="Blue" aria-pressed="false"></button><button type="button" class="staal" value="violet" style="--k:#7350C6" aria-label="Violet" title="Violet" aria-pressed="false"></button></div></fieldset>
+    </article>
+    <article data-stop="cpu">
+      <h2>Both processors have work to do again</h2>
+      <p>Firefox has no fast JavaScript for this processor. Ours does: a compiler that turns JavaScript into real G5 machine code. Films, pages and the desktop use AltiVec, the part of the chip that was made for this and that Debian's film library leaves unused.</p>
+      <dl class="meting">
+        <div class="groep"><dt>JavaScript in the browser, less is better</dt><dd class="oud" style="--b:100%"><i></i><b>1485 ms</b> <span>without our changes</span></dd><dd class="nu" style="--b:13.1%"><i></i><b>194 ms</b> <span>AnodizedOS</span></dd></div>
+        <div class="groep"><dt>Film in 1080p, pictures a second</dt><dd class="oud" style="--b:40%"><i></i><b>16</b> <span>without our changes</span></dd><dd class="nu" style="--b:100%"><i></i><b>over 40</b> <span>AnodizedOS</span></dd></div>
+      </dl>
+      <p>Scrolling a page is smoother too. On my G5 with the X1950 XT, Wikipedia went from 32 to 48 pictures a second and a busy news site from 8 to 25. Loading a heavy page still takes patience.</p>
+      <p class="klein">Measured on a Dual Core 2.0. The compiler is the work of runlevel5 and others; we built it in and repaired what was left.</p>
+    </article>
+    <article data-stop="gpu">
+      <h2>3D on a card that Linux could not use</h2>
+      <p>Apple's firmware never starts the 3D part of a Radeon X1900, and the card has no tables that Linux can read. Our kernel does the first. For the second there is a free video BIOS, written from AMD's public documents. Nothing is written to the card.</p>
+      <p>Doom 3 runs at 1920 × 1200 on my X1950 XT: about 41 pictures a second while walking through the demo and 28 standing still in a heavy spot, at high quality with shadows.</p>
+      <p class="klein">The GeForce 6600 LE that Apple put in this Mac works in 3D too, with two repairs of our own against tearing.</p>
+    </article>
+    <article data-stop="fan">
+      <h2>Quiet when there is nothing to do</h2>
+      <p>The fan of the X1900 follows the temperature of the card: about 2000 turns a minute at rest, 2900 after four minutes of 3D. Without that it runs at full speed all day.</p>
+      <p>Want to watch? Put the meters in the bar: processors, graphics card, memory, temperatures and every fan in the case.</p>
+    </article>
+    <article data-stop="disk">
+      <h2>Two minutes to install, then it looks after itself</h2>
+      <p>The installer asks one question at a time. On my G5, copying to an SSD took about two minutes. Your other disks are left alone, so Mac OS X can stay on a second one.</p>
+      <p>After that, Programs and Updates brings everything, from a new kernel to a new browser. Nothing is installed by itself, and the previous kernel stays in the start menu.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bureau" id="desktop">
+  <div class="kop"><h2>This is what you get</h2><p>Real pictures of the system. Choose light or dark at the top right, and the desktop goes along, as it does on the Mac.</p></div>
+  <div class="scherm"><div class="beeld" id="beeld"><img data-s="bureau" data-look="dark" data-src="img/scherm/bureau-donker.webp" alt="Desktop"><img data-s="bureau" data-look="light" data-src="img/scherm/bureau-licht.webp" alt="Desktop"><img data-s="cathode" data-look="dark" data-src="img/scherm/cathode.webp" alt="Cathode"><img data-s="kantoor" data-look="dark" data-src="img/scherm/kantoor.webp" alt="Writer"><img data-s="programmas" data-look="dark" data-src="img/scherm/programmas.webp" alt="Programs"><img data-s="winkel" data-look="dark" data-src="img/scherm/winkel.webp" alt="Updates"><img data-s="meters" data-look="dark" data-src="img/scherm/meters.webp" alt="Meters"><img data-s="terminal" data-look="dark" data-src="img/scherm/terminal.webp" alt="Terminal"><img data-s="uiterlijk" data-look="dark" data-src="img/scherm/uiterlijk.webp" alt="Appearance"><img data-s="stappen" data-look="dark" data-src="img/scherm/stappen.webp" alt="First Steps"></div></div>
+  <div class="dok" role="tablist" aria-label="Programs"><button type="button" role="tab" value="bureau" aria-selected="false"><img src="img/icoon/bestanden.svg" alt="" width="60" height="60">Desktop</button><button type="button" role="tab" value="cathode" aria-selected="false"><img src="img/icoon/cathode.svg" alt="" width="60" height="60">Cathode</button><button type="button" role="tab" value="kantoor" aria-selected="false"><img src="img/icoon/kantoor.svg" alt="" width="60" height="60">Writer</button><button type="button" role="tab" value="programmas" aria-selected="false"><img src="img/icoon/raster.svg" alt="" width="60" height="60">Programs</button><button type="button" role="tab" value="winkel" aria-selected="false"><img src="img/icoon/programmas.svg" alt="" width="60" height="60">Updates</button><button type="button" role="tab" value="meters" aria-selected="false"><img src="img/icoon/meters.svg" alt="" width="60" height="60">Meters</button><button type="button" role="tab" value="terminal" aria-selected="false"><img src="img/icoon/terminal.svg" alt="" width="60" height="60">Terminal</button><button type="button" role="tab" value="uiterlijk" aria-selected="false"><img src="img/icoon/uiterlijk.svg" alt="" width="60" height="60">Appearance</button><button type="button" role="tab" value="stappen" aria-selected="false"><img src="img/icoon/anodizedos.svg" alt="" width="60" height="60">First Steps</button></div>
+  <div class="uitleg" id="uitleg"><p data-s="bureau" hidden>A menu bar at the top, a dock at the bottom, windows where you put them. The browser is Anode: Firefox 153 ESR with our changes and uBlock Origin. The cat and the red panda belong to the processor and the graphics card of this Mac. They only become your wallpaper if you ask for it.</p><p data-s="cathode" hidden>YouTube without its website, which keeps both processors busy before a film even starts. Search, follow channels and watch in one window, up to 1080p.</p><p data-s="kantoor" hidden>LibreOffice for letters, spreadsheets and presentations. It opens Word and Excel files too.</p><p data-s="programmas" hidden>LibreOffice, GIMP, VLC, Gapless for music, mail, a PDF reader and more. Programs and Updates adds others from Debian.</p><p data-s="winkel" hidden>Adding programs, from Inkscape to HandBrake, and installing updates happens in one window: Programs and Updates. Tailscale is in there too, to reach your own computers from anywhere. It did not exist for this processor, so we built it.</p><p data-s="meters" hidden>Both processors, the graphics card, memory, temperatures and fans. You choose which ones stay in the bar.</p><p data-s="terminal" hidden>A new window first tells you which Mac you are on: processors, graphics card, cooling and age. This one is our own G5.</p><p data-s="uiterlijk" hidden>Light, dark, or let the clock decide. Choose a wallpaper, and whether you want to see the figures of the G5 team.</p><p data-s="stappen" hidden>Light or dark, meters, weather, screensaver, remote login. It asks once, after installing, and you can change it all later.</p></div>
+</section>
+
+<section class="film wolf" id="hd5770">
+  <div class="kop"><h2>A new foe? He's with us.</h2><p>The Radeon HD 5770 is a graphics card made for a PC. Since 1.1.33 it works in a Power Mac G5 of late 2005: 3D, films and the browser. Turn your sound down a little first.</p><p><a href="guide/#a-graphics-card-made-for-a-pc">What to know before you put one in</a></p></div>
+  <video controls preload="none" playsinline poster="media/hd5770.jpg" width="1920" height="1080"><source src="media/hd5770.mp4" type="video/mp4"></video>
+  <p class="klein">The photos and the pictures of the screen are of my own G5. The figures and the music were made with AI. The film in it is <a href="https://studio.blender.org/projects/spring/">Spring</a>, (CC) Blender Foundation, CC BY 4.0. Tried on one Mac, with one HD 5770. Another owner got a <a href="https://apfelhammer.de/posts/running-a-pc-amd-radeon-hd-7570-with-full-3d-acceleration-in-a-powermac-g5-late-2005-on-anodizedos/">Radeon HD 7570</a> to work as well, by hand. <a href="https://youtu.be/tPDbSgHeo64">On YouTube</a></p>
+</section>
+
+<section class="film" id="film">
+  <div class="kop"><h2>See it run</h2><p>90 seconds, recorded on the real G5 by the machine itself.</p></div>
+  <video controls preload="none" playsinline poster="media/film.jpg" width="1920" height="1080"><source src="media/film.mp4" type="video/mp4"></video>
+  <p class="klein">Recording slows the G5 down a little; in daily use it runs smoother. The music and the figures were made with AI. The film in it is <a href="https://studio.blender.org/projects/spring/">Spring</a>, (CC) Blender Foundation, CC BY 4.0. <a href="https://youtu.be/WWYDD7dDRWc">In 4K on YouTube</a></p>
+  <details class="telefoon"><summary>The same G5, filmed with a phone</summary><video controls preload="none" playsinline poster="media/telefoon.jpg" width="1920" height="1080"><source src="media/telefoon.mp4" type="video/mp4"></video><p class="klein">83 seconds, from the chime to the meters. A little grainy, and parts that play faster say so on screen. Here too the film in it is Spring. <a href="https://youtu.be/dLYnHhdyLkY">In 4K on YouTube</a></p></details>
+</section>
+
+<section class="keuze" id="mac" data-merk="ati">
+  <div class="binnen">
+    <h2>Will it run on my Mac?</h2>
+    <p class="zin">I have <select id="kies-mac" aria-label="Your Mac"><option value="dc20">a G5 Dual Core 2.0</option><option value="dc23">a G5 Dual Core 2.3</option><option value="quad">a G5 Quad 2.5</option><option value="dual">a dual G5, 2003 to 2005</option><option value="single">a single G5, 2003 or 2004</option><option value="imac04">an iMac G5, 2004</option><option value="imac05">an iMac G5, early 2005</option><option value="isight">an iMac G5 with iSight</option><option value="xserve">an Xserve G5</option><option value="g4">a G4 of any kind</option></select><span id="met"> with a <select id="kies-kaart" aria-label="Graphics card"></select></span>.</p>
+    <div class="uitslag" aria-live="polite"><p class="oordeel" id="oordeel"></p><p id="toelichting"></p></div>
+    <p class="klein">Eight machines have really run AnodizedOS: my Dual Core 2.0, my Quad 2.5 at half speed, and from other owners a Quad 2.5 at full speed, three Dual Core 2.0s and two older dual 2.0s. For the others this says what the software contains, not what has been seen. Tried it on yours? Copy Summary in About This Mac makes a short text about your Mac, to paste on a forum or in a mail. <a href="https://github.com/firehawk-86/anodizedos/blob/main/MODELS.md">Every model and card</a></p>
+    <button type="button" class="tekstknop" id="figuren" data-weg="Hide the figures" data-terug="Show the figures">Hide the figures</button>
+  </div>
+  <div class="duo" id="duo" aria-hidden="true"><img id="duo1" alt="" hidden><img id="duo2" alt="" hidden></div>
+</section>
+
+<section class="anderen" id="others">
+  <img src="img/anderen-tak-1200.webp" srcset="img/anderen-tak-1200.webp 1200w, img/anderen-tak-2400.webp 2400w" sizes="(max-width: 1100px) 100vw, 66vw" width="1200" height="677" loading="lazy" alt="A Power Mac G5 beside an Apple Cinema Display that shows the AnodizedOS desktop, on a wooden desk with a Japanese keyboard">
+  <div class="kop"><h2>About 38 dollars, screen included</h2><p>Tak_Create found this G5 and its Cinema Display as junk. It still has the GeForce 6600 LE that Apple put in it. AnodizedOS runs from the DVD here, so Mac OS X Tiger stays untouched on the disk, and YouTube plays smoothly in Cathode.</p><blockquote lang="en">“this os feels crisp, clean, and built specifically for this machine”</blockquote><p class="klein">Photo and words: <a href="https://github.com/tak-japan">Tak_Create</a></p></div>
+</section>
+
+<section class="installeren" id="install">
+  <div class="kop"><h2>Put it on your G5</h2><p>You need 2 GB of memory (4 GB is better), a USB stick of 4 GB or a DVD and, to install, a disk of at least 14 GB.</p><p>The guide takes you through it step by step, also with a keyboard that is not American. <a href="guide/">Guide</a></p></div>
+  <p class="let-op">Installing erases the whole disk you choose. Back up what matters to you first, and do not use this as your only computer.</p>
+  <ol class="stappen">
+    <li><h3>Download</h3><p>This is a test version, 1.1.33 of 1 January 2027. <a href="whats-new/">What's new</a></p><p class="downloads"><a class="knop" href="https://github.com/firehawk-86/anodizedos/releases/download/v1.1.33/AnodizedOS-1.1-g5-usb.img">For a USB stick, 1.8 GB</a><a class="knop tweede" href="https://github.com/firehawk-86/anodizedos/releases/download/v1.1.33/AnodizedOS-1.1-g5.iso">For a DVD, 1.3 GB</a></p></li>
+    <li><h3>Write it</h3><p>Use balenaEtcher, Raspberry Pi Imager or <code>dd</code> for the stick. This erases the stick. The DVD image goes onto an ordinary disc.</p></li>
+    <li><h3>Start the Mac from it</h3><p>Hold <kbd>Cmd</kbd> <kbd>Option</kbd> <kbd>O</kbd> <kbd>F</kbd> while the Mac starts, until a white screen with text appears. Type this line and press Return. It then stays quiet for a few minutes: the Mac itself reads a stick slowly.</p><figure class="of"><pre>0 &gt; <kbd>boot ud:2,\\:tbxi</kbd><i></i></pre><figcaption>Open Firmware on the G5</figcaption></figure><p>With the DVD there is nothing to type. Hold <kbd>Option</kbd> and choose the disc with our A on it.</p></li>
+    <li><h3>Try or install</h3><p>Choose your language, then Try or Install. Trying changes nothing on your Mac.</p><img class="welkom" src="img/scherm/welkom.webp" width="904" height="589" loading="lazy" alt="The welcome window of AnodizedOS with a list of languages and the buttons Try and Install"></li>
+  </ol>
+  <details><summary>Check that the download really comes from us</summary><p>Put the image, <code>SHA256SUMS</code>, <code>SHA256SUMS.asc</code> and <a href="https://github.com/firehawk-86/anodizedos/blob/main/overlay/usr/share/keyrings/anodizedos.gpg">anodizedos.gpg</a> in one folder.</p><pre class="code">sha256sum -c --ignore-missing SHA256SUMS
+gpg --import anodizedos.gpg
+gpg --verify SHA256SUMS.asc SHA256SUMS</pre><p>It should say “Good signature from AnodizedOS”, with this fingerprint: <code>EBDD E539 386F BDD3 6C75 9377 CC5C 37C3 314A F672</code></p></details>
+</section>
+
+<section class="eerlijk" id="limits">
+  <h2>What does not work</h2>
+  <ul><li><b>Sleep.</b> The picture does not come back on a Radeon X1900, so standby is off. To try out there is hibernation: it keeps everything you have open on the disk and switches the Mac off. It is off until you turn it on in First Steps, and was only tried on one Mac, with a Radeon X1950 XT and a GeForce 6600 LE.</li><li><b>YouTube in the browser</b> goes up to 480p. Use Cathode for more. 1080p at 60 pictures a second is too much for a G5.</li><li><b>Netflix and Spotify's web player.</b> There is no official module for their copy protection on this processor.</li><li><b>Security updates on the same day.</b> Debian has no security team for this processor. Repairs come with our next version.</li><li><b>A G4.</b> It is 32-bit.</li><li><b>AirPort, right after installing.</b> The card needs a file that we may not pass on. Connect a network cable once and press the button for it in First Steps. Not tried on a real card yet. If you have one, <a href="https://github.com/firehawk-86/anodizedos/issues">tell me how it went</a>.</li></ul>
+</section>
+
+<section class="over" id="about">
+  <div class="brief">
+    <h2>Why I started this</h2>
+    <p>Hi! I am a Dutch millennial guy who likes to tinker with old computers, arcade machines and consoles. I also work out three times a week, which is useful when your computer weighs 20 kilos and lives in the attic.</p>
+    <p>The Power Mac G5 appeals to me because of its PowerPC processor: something different for once from x86 and ARM. It also keeps that attic nice and warm. Linux has been a hobby of mine for many years too, and it is what I run on my own PC.</p>
+    <p>On the G5 I always ran into the same problems. The Linux systems were too old or too hard to install, and above all my Radeon X1900 XT never worked properly. Then AI became this good, I ran out of excuses, and I decided to try making one myself.</p>
+    <p>And it is always fun to give “obsolete” hardware a purpose again. Mine is 21 now: finally old enough to drink, even in America.</p>
+    <p class="af">firehawk-86</p>
+  </div>
+  <figure><img src="img/voorkant.webp" width="1400" height="1867" loading="lazy" alt="The perforated front of a Power Mac G5 on a white desk in an attic, its power light on"></figure>
+  <figure class="tweede"><img src="img/open-eigen.webp" width="1800" height="1350" loading="lazy" alt="The same G5 with its side panel off, the red Radeon X1900 above the processors"><figcaption>My G5, open, with the X1900 in it. Everything on this page was measured on this one.</figcaption></figure>
+  <div class="ai"><h2>Mainly built by an AI, steered and tested by me</h2><p>Claude, the AI model of Anthropic, wrote nearly all of the code and these texts. I had the idea, decide what goes in and how it looks, and use it on my own G5, where I found faults that no test had noticed.</p><p>No human has reviewed our code line by line. Every patch, script and test is <a href="https://github.com/firehawk-86/anodizedos">open on GitHub</a>, so you can look for yourself.</p></div>
+  <figure class="plank"><div><img class="groot" src="img/quad.webp" width="1800" height="1350" loading="lazy" alt="An open Power Mac G5 Quad on the floor, the cover off its liquid cooling"><img src="img/plank-imac.webp" width="1500" height="945" loading="lazy" alt="Two iMac G3s on a shelf, one with blue speakers and one white, cables and a board above them"><img src="img/plank-g3g4.webp" width="1200" height="960" loading="lazy" alt="A beige Power Macintosh G3 tower with keyboard and mouse on top, next to a silver Power Mac G4"></div><figcaption>The rest of the PowerPC family: my Quad with its liquid cooling, two iMac G3s, a Power Macintosh G3 and a Power Mac G4. The G3s and the G4 are 32-bit, so AnodizedOS does not run on them.</figcaption></figure>
+  <div class="hulp" id="quad"><h2>Can you help me get my Quad going again?</h2><div><p>It does not leak, but it overheats: at full speed the second processor reaches 92 °C within three seconds. New thermal paste, twice, did not help, and replacing the liquid cooling is too complicated for me. If you have done this before, or have an idea, please get in touch on <a href="https://github.com/firehawk-86/anodizedos/issues">GitHub</a> or <a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">MacRumors</a>.</p><details class="wat"><summary>What I know and have tried</summary><ul><li><b>The machine.</b> A Quad 2.5 of late 2005 with the Delphi liquid cooling with one pump (603-8505-B). It starts and works. No leak and no corrosion to be seen.</li><li><b>At rest.</b> The first processor sits at 39 °C, the second at 46 and 55 °C. The pump already runs at its maximum then, around 3600 turns a minute.</li><li><b>At full speed.</b> After three seconds the hottest core of the second processor is at 92 °C and that of the first at 66 °C. Then I stop the test.</li><li><b>Thermal paste.</b> Renewed twice on both processors, the last time a thin layer of MX-4. It made no difference.</li><li><b>Apple's own test</b> (Apple Service Diagnostic 2.6.3) fails both processors: “Processor Max. temperature exceeded” and “Processor 1 communications error”.</li><li><b>At reduced speed</b> it does stay stable: 62 °C after 90 seconds with all four cores at work.</li><li><b>A computer museum with a repair service</b> looked at it and will not do it: it needs a new pump and radiator, which is a few hundred euros in parts and many hours, and it may start to leak afterwards.</li><li><b>My suspicion,</b> not proven: the coolant flows badly past the second processor, or that processor card itself is faulty.</li></ul></details></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="slot"><p>Your G5 is still in the attic, isn't it?</p><p class="knoppen"><a class="knop" href="#install">Get version 1.1.33</a></p></div>
+  <div class="onder">
+    <ul><li><a href="https://github.com/firehawk-86/anodizedos">Source code</a></li><li><a href="guide/">Guide</a></li><li><a href="whats-new/">All versions</a></li><li><a href="https://github.com/firehawk-86/anodizedos/issues">Report a problem</a></li><li><a href="https://forums.macrumors.com/threads/anodizedos-a-linux-desktop-for-the-power-mac-g5-with-3d-on-the-radeon-x1900.2497474/">Topic on MacRumors</a></li><li><a href="https://www.youtube.com/@AnodizedOS">YouTube</a></li></ul>
+    <p>Built on <a href="https://www.ports.debian.org/">Debian Ports</a> for 64-bit PowerPC, with the Xfce desktop. Thanks to runlevel5/firefox-ppc64, Olsro/powervlc, the G4 Linux project and Vince Liuice. Our scripts are MIT, the kernel changes GPL-2.0, the browser changes MPL-2.0.</p>
+    <p>Photo of the open G5: Bernie Kohl, CC0; the anodised colours are ours. The page in the browser is <a href="https://en.wikipedia.org/wiki/Power_Mac_G5">Power Mac G5</a> on Wikipedia, CC BY-SA 4.0. Letters: Special Gothic, OFL.</p>
+    <p>AnodizedOS is not made or endorsed by Apple, Mozilla, Debian, AMD, NVIDIA, Anthropic, Tailscale, id Software or Wikipedia. Power Mac is a trademark of Apple, Firefox of Mozilla, Debian of Software in the Public Interest, Inc.</p>
+  </div>
+</footer>
+<script>window.T={"o_ja": "Yes. This is the one it was made on.", "o_half": "Yes, and at full speed if the cooling is good.", "o_lezer": "Yes. Another owner runs it on exactly this Mac with this card.", "o_beide": "Probably. This Mac and this card have both run it, but not together.", "o_kaart": "Probably. The card is tested, this Mac is not.", "o_mac": "Probably. The Mac is tested, this card is not.", "o_misschien": "It may. Nobody has tried it yet.", "o_nee": "No. That is a 32-bit Mac.", "u_x1900": "3D works without extra files. Tested with an X1950 XT for the PC that was flashed as the Mac card; it gets all of its 512 MB.", "u_hd5770": "A card made for a PC, new in 1.1.33. 3D works, and the card decodes H.264 films itself. It gives no picture before AnodizedOS starts, so keep the card of the Mac.", "u_6600le": "3D works, with repairs of our own. It is slower than the X1900. With 1.1.32 another owner gets around 10 pictures a second in Doom 3 at 1024x768. Mac OS X is faster there, 25 to 30.", "u_6600": "3D works, with the same driver as the 6600 LE. Tested in my Quad. Since 1.1.32 OpenArena runs well at 1024x768, about 58 pictures a second. Doom 3 is still slow, 15 to 20.", "u_7800": "The same family of driver as the 6600 LE. Others have reported wrong 3D pictures on these cards.", "u_fx4500": "Another owner has it in a Quad: the desktop, the browser and YouTube work, films on the full screen stutter. We have not heard about 3D games yet; others have reported wrong 3D pictures on these cards.", "u_9600": "Another owner runs it in a dual 2.0 of 2003, from the DVD and from the disk. The desktop is slow there, I am looking into it. If the card has both DVI and ADC, use DVI.", "u_9800": "The driver supports the chip, but does not know how this Mac card is wired. The picture may come out of the other connector. If the card has both DVI and ADC, use DVI.", "u_6800": "The same family of driver as the 6600 LE.", "u_fx": "An old chip with 64 MB. Expect a plain desktop and no more.", "u_imac05": "The driver supports the chip, but does not know this iMac by name.", "u_isight": "The driver knows this iMac by name. We have not looked at the camera and the remote control.", "u_xserve": "A simple PCI card gives a picture but no useful 3D. Without a card you can use it over SSH.", "u_ander": "If the screen stays black, choose “Safe graphics” in the start menu. Everything works then, only slower. Once AnodizedOS is on a disk, it does this by itself after a failed start.", "u_g4": "AnodizedOS needs the 64-bit processor of a G5. For a G4, look at the G4 Linux project.", "u_quad": "I have a Quad too. At full speed mine overheats and freezes, because its liquid cooling is worn out; at half speed it runs fine. <a href=\"#quad\">Can you help?<\/a> With good cooling full speed does work: another owner showed that on Reddit.", "u_meld": "Did you try it? <a href=\"https://github.com/firehawk-86/anodizedos/issues\">Tell me how it went<\/a>, also when it simply works.", "ander": "different card"};window.R="";window.L="en";window.B=""</script>
+<script src="pagina.js?acce5f85"></script>
+</body>
+</html>

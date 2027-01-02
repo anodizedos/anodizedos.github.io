@@ -1,0 +1,157 @@
+@font-face{font-family:"Special Gothic";src:url(fonts/special-gothic.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Special Gothic Expanded";src:url(fonts/special-gothic-expanded.woff2) format("woff2");font-display:swap}
+:root{--grond:#CDD0D4;--plaat:#DFE1E4;--inkt:#15161A;--zacht:#43474E;--lijn:#A3A8AF;--link:#1F4F91;--knop:#2B68B0;--metaal:#8D939B;--balk:#E0E2E5;--rand:max(22px,5.2vw);--foto:none;color-scheme:light}
+:root[data-look=dark]{--grond:#191B1E;--plaat:#24272B;--inkt:#ECEEF0;--zacht:#A9AEB6;--lijn:#3D4147;--link:#8DBBF2;--knop:#2B68B0;--metaal:#6D737C;--balk:#16171A;--foto:brightness(.84) contrast(1.04);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%;scrollbar-color:var(--metaal) var(--grond)}
+body{margin:0;background:var(--grond);color:var(--inkt);font:400 1.125rem/1.5 "Special Gothic",system-ui,sans-serif;font-stretch:100%;transition:background-color .9s,color .9s}
+::selection{background:var(--knop);color:#fff}
+h1,h2{font-family:"Special Gothic Expanded","Special Gothic",sans-serif;font-weight:400;letter-spacing:-.022em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,4.15vw,4.3rem);line-height:1.02}
+h2{font-size:clamp(1.65rem,2.75vw,2.75rem);line-height:1.08}
+h3{font-size:1.25rem;font-weight:650;line-height:1.25;margin:0}
+p{margin:0;text-wrap:pretty}a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--knop);outline-offset:3px;border-radius:4px}[data-look=dark] :focus-visible{outline-color:#8DBBF2}
+.klein{font-size:.98rem;color:var(--zacht)}
+.alleen-voorlezen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sla-over{position:fixed;left:12px;top:-60px;z-index:20;background:var(--knop);color:#fff;padding:10px 16px;border-radius:8px}.sla-over:focus{top:8px}
+kbd,code,pre{font-family:ui-monospace,"JetBrains Mono","SF Mono",Menlo,Consolas,monospace;font-size:.92em}
+/* the bar, as in the system */
+.balk{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);height:48px;padding:0 var(--rand);background:var(--balk);font-size:1rem;transition:background-color .9s}
+.balk a{color:inherit;text-decoration:none}.balk nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.merk{display:flex;align-items:center;gap:9px;font-weight:650}.merk svg{width:21px;height:20px;fill:currentColor}
+.balk nav{display:flex;gap:clamp(14px,1.8vw,26px)}
+.rechts{margin-left:auto;display:flex;align-items:center;gap:8px}
+.taal select{appearance:none;font:inherit;color:inherit;background:none;border:0;border-radius:8px;padding:7px 10px;cursor:pointer}.taal select:hover,.maan:hover{background:color-mix(in srgb,var(--inkt) 10%,transparent)}.taal option{background:var(--plaat);color:var(--inkt);padding:.4em .9em}
+.maan{width:40px;height:40px;display:grid;place-items:center;background:none;border:0;border-radius:8px;color:inherit;cursor:pointer}.maan svg{width:20px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}[data-look=dark] #look svg{transform:rotate(180deg)}.menu{display:none}
+/* buttons */
+.knop{display:inline-block;background:var(--knop);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:10px;transition:background-color .2s}.knop:hover{background:#1F5595}.knop:active{background:#194780}
+.knop.tweede{background:none;color:var(--inkt);box-shadow:inset 0 0 0 1.5px var(--metaal)}.knop.tweede:hover{background:var(--plaat)}
+.knoppen{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}.tekstlink{color:var(--inkt)}
+.tekstknop{font:inherit;font-size:.98rem;background:none;border:0;padding:8px 0;color:inherit;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
+/* the machine */
+.kast{display:grid;grid-template-columns:minmax(330px,40%) 1fr;padding-left:var(--rand)}
+.toneel{grid-area:1/2;position:sticky;top:48px;height:calc(100svh - 48px);overflow:hidden}
+.verhaal{grid-area:1/1;position:relative;z-index:1}
+.verhaal article{min-height:calc(100svh - 48px);display:flex;flex-direction:column;justify-content:center;gap:20px;padding:40px 0;max-width:35rem}
+.verhaal article{padding-right:3.4vw}.verhaal article:last-child{padding-bottom:12vh}
+.opening{gap:26px!important}.opening h1{margin-right:-1.2em}.intro{font-size:1.3rem;line-height:1.42;max-width:31rem}
+.machine{position:absolute;left:0;top:0;width:var(--w,500px);aspect-ratio:1280/1532;transform-origin:0 0;transform:translate3d(var(--x,0),var(--y,0),0) scale(var(--s,1));transition:transform 1.15s cubic-bezier(.22,.8,.2,1);filter:var(--foto);will-change:transform}
+.machine::before{content:"";position:absolute;left:1%;right:1%;bottom:4.4%;height:3.4%;border-radius:50%;background:rgba(10,12,16,.5);filter:blur(14px)}.machine img{position:absolute;display:block}.machine .foto{inset:0;width:100%;height:100%}
+.laag{clip-path:inset(100% 0 0 0);transition:clip-path 1s cubic-bezier(.3,.7,.2,1)}
+.laag.aan{clip-path:inset(0 0 0 0);transition-duration:1.5s}
+.stil .machine{transition:none}
+
+.stalen{border:0;margin:6px 0 0;padding:0}.stalen legend{padding:0 0 10px;font-size:.98rem;color:var(--zacht)}
+.stalen{min-width:0}.stalen div{display:flex;gap:7px;width:max-content;max-width:100%}.stalen div:has(:focus-visible){outline:3px solid var(--knop);outline-offset:14px;border-radius:2px}[data-look=dark] .stalen div:has(:focus-visible){outline-color:#8DBBF2}
+.staal{width:38px;height:58px;border:0;border-radius:6px;padding:0;cursor:pointer;background:linear-gradient(168deg,color-mix(in srgb,var(--k) 62%,#fff),var(--k) 42%,color-mix(in srgb,var(--k) 74%,#000));-webkit-mask:radial-gradient(circle at 50% 12px,transparent 4.6px,#000 5.4px);mask:radial-gradient(circle at 50% 12px,transparent 4.6px,#000 5.4px);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.staal:hover{transform:translateY(-4px)}.staal[aria-pressed=true]{transform:translateY(-10px)}
+.staal:focus-visible{outline:0;transform:translateY(-10px) scale(1.12)}
+.meting{margin:4px 0;display:grid;gap:20px}.meting .groep{display:grid;gap:5px}.meting dt{font-weight:600}.meting dd{margin:0;position:relative;font-variant-numeric:tabular-nums}
+.meting i{display:block;height:11px;width:var(--b);min-width:3px;border-radius:2px;background:var(--metaal)}.meting .nu i{background:#D9682A}.meting b{font-weight:650}.meting span{color:var(--zacht)}
+/* the desktop */
+section{position:relative}.kop{display:grid;gap:14px;max-width:44rem}
+.bureau{padding:clamp(80px,12vw,170px) var(--rand) 0}
+.scherm{margin:clamp(28px,4vw,52px) auto 0;max-width:min(1500px,calc((100svh - 190px)*1.6));}
+.beeld{position:relative;aspect-ratio:16/10;background:#0c0d0f;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px color-mix(in srgb,var(--inkt) 26%,transparent),0 34px 60px -26px rgba(8,10,14,.55)}
+.beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
+.beeld img.aan{opacity:1;visibility:visible;transition:opacity .9s}
+.dok{display:flex;justify-content:center;gap:clamp(2px,.7vw,10px);width:max-content;max-width:100%;margin:22px auto 0;padding:8px 10px;background:var(--plaat);border-radius:20px;overflow-x:auto;transition:background-color .9s}
+.dok button{flex:none;background:none;border:0;padding:4px 6px 9px;border-radius:12px;cursor:pointer;position:relative;color:inherit;font:inherit;font-size:.86rem}
+.dok button img{display:block;width:clamp(44px,4.6vw,60px);height:auto;margin:0 auto 3px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.dok button:hover img{transform:translateY(-4px)}
+.dok button[aria-selected=true]::after{content:"";position:absolute;left:50%;bottom:2px;width:16px;height:3px;margin-left:-8px;border-radius:2px;background:var(--knop)}
+.uitleg{max-width:40rem;margin:20px auto 0;text-align:center;min-height:5.6em}.uitleg p[hidden]{display:none}
+/* the film */
+.film{margin-top:clamp(80px,11vw,150px);padding:clamp(70px,9vw,130px) var(--rand);background:#0E0F11;color:#ECEEF0;--zacht:#A9AEB6;--link:#8DBBF2;display:grid;gap:30px;grid-template-columns:minmax(260px,1fr) minmax(0,2.4fr);column-gap:5vw;align-items:end}
+.film video{width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#000;grid-area:1/2/3/3}.film .kop{align-self:start}
+.wolf{background:#21172B;--zacht:#BBAEC4;--link:#FF9BA3}.wolf+.film{margin-top:0}
+.film .telefoon{grid-column:2;margin:0;border-color:#2A2D32;max-width:none;width:100%}.film .telefoon video{grid-area:auto;max-width:860px;margin-top:18px;display:block}
+/* will it run */
+.keuze{--vlak:#5F666F;--op:#fff;background:var(--vlak);color:var(--op);--link:var(--op);--zacht:var(--op);padding:0 var(--rand);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);transition:background-color .8s;overflow:hidden}
+.keuze[data-merk=ati]{--vlak:#B3122B}.keuze[data-merk=nvidia]{--vlak:#76B900;--op:#101407}.keuze[data-merk=nee]{--vlak:#2A2C31}
+.keuze .binnen{padding:clamp(70px,9vw,130px) 0;display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-content:center;position:relative;z-index:1}
+.keuze h2{font-size:1.25rem;font-family:inherit;font-weight:650;letter-spacing:0}
+.zin{font:400 clamp(1.18rem,3.1vw,3.1rem)/1.36 "Special Gothic Expanded",sans-serif;letter-spacing:-.022em;text-wrap:wrap}
+.zin select{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;border-bottom:3px solid currentColor;border-radius:0;padding:0 1.1em 0 0;margin:0;max-width:100%;cursor:pointer;appearance:none;field-sizing:content;text-overflow:ellipsis;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12'%3E%3Cpath d='M2 2l8 8 8-8' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E") no-repeat right .1em center/.6em}
+.keuze[data-merk=nvidia] .zin select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12'%3E%3Cpath d='M2 2l8 8 8-8' fill='none' stroke='%23101407' stroke-width='3'/%3E%3C/svg%3E");background-position:right .1em center;background-size:.6em;background-repeat:no-repeat}
+.zin select:focus-visible{outline-color:var(--op)}.zin option{font:1rem "Special Gothic",sans-serif;background:var(--plaat);color:var(--inkt);padding:.4em .9em}
+.uitslag{display:grid;gap:8px;max-width:38rem;min-height:7.6em;align-content:start}.oordeel{font-size:1.5rem;font-weight:650;line-height:1.25}.keuze .klein{max-width:38rem}.keuze .tekstknop{justify-self:start}
+.duo{position:relative;min-height:100%}.duo img{position:absolute;bottom:0;height:min(78%,540px);width:auto;max-width:none;filter:drop-shadow(0 14px 18px rgba(0,0,0,.32));animation:op .55s cubic-bezier(.2,.8,.2,1)}
+#duo1{left:-9%}#duo2{right:-4%;height:min(60%,410px);z-index:1}.duo.alleen #duo1{left:20%}@keyframes op{from{transform:translateY(46px);opacity:0}}
+/* the opened lists, drawn by the page where the browser can do that; a phone and older browsers keep their own list */
+@media (hover:hover) and (pointer:fine){@supports (appearance:base-select){
+.zin select,.zin select::picker(select),.taal select,.taal select::picker(select){appearance:base-select}
+.zin select,.taal select{min-height:0;min-width:0}select::picker-icon{display:none}.zin select:open,.taal select:open{outline:none}
+.zin select{display:inline-block;vertical-align:baseline;white-space:nowrap;overflow:clip;overflow-clip-margin:3px;line-height:inherit}
+.keuze{--lijst:#fff;--letter:#15161A;--raak:var(--vlak);--opraak:var(--op)}.keuze[data-merk=nvidia]{--lijst:#101407;--letter:#fff}
+.taal{--lijst:var(--plaat);--letter:var(--inkt);--raak:var(--knop);--opraak:#fff}
+select::picker(select){margin:10px 0;padding:8px;border:0;border-radius:10px;background:var(--lijst);color:var(--letter);box-shadow:0 18px 44px rgba(0,0,0,.34);max-height:min(70vh,34rem);scrollbar-width:thin;scrollbar-color:var(--letter) transparent;opacity:0;translate:0 -6px;transition:opacity .16s,translate .16s cubic-bezier(.2,.8,.2,1),overlay .16s allow-discrete,display .16s allow-discrete}
+select:open::picker(select){opacity:1;translate:none}@starting-style{select:open::picker(select){opacity:0;translate:0 -6px}}
+.zin select::picker(select){margin-left:-22px;min-width:20rem}.taal select::picker(select){min-width:11rem}
+.zin option,.taal option{display:flex;align-items:center;gap:1.4em;min-height:0;padding:.42em 14px;border-radius:5px;font:400 1.125rem/1.4 "Special Gothic",sans-serif;letter-spacing:0;white-space:nowrap;background:none;color:inherit;cursor:pointer;outline-offset:-2px}
+.taal option{font-size:1rem}option::checkmark{order:1;margin-left:auto;font-size:.9em}option:checked{font-weight:650}
+.zin option:focus-visible,.taal option:focus-visible{outline:2px solid var(--raak);background:none;color:inherit;border-radius:5px}.zin option:hover,.taal option:hover{background:var(--raak);color:var(--opraak)}
+}}
+/* install */
+.installeren{padding:clamp(80px,11vw,160px) var(--rand) 0}
+.let-op{margin-top:26px;max-width:44rem;font-weight:600;padding:16px 20px;border:2px solid #C33A42;border-radius:10px}
+.stappen{list-style:none;counter-reset:s;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(40px,5vw,72px) 4vw}
+.stappen li{counter-increment:s;display:grid;gap:12px;align-content:start;grid-column:span 5}.stappen li:nth-child(odd){grid-column:1/span 7}
+.stappen li::before{content:counter(s);font:400 3.4rem/1 "Special Gothic Expanded",sans-serif;color:var(--metaal)}
+.stappen p{max-width:36rem}.welkom{width:100%;max-width:36rem;height:auto;border-radius:8px;margin-top:8px}.downloads{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+kbd{border:1px solid var(--lijn);border-radius:5px;padding:1px 6px;background:var(--plaat);white-space:nowrap}
+.of{margin:8px 0}.of pre{margin:0;background:#fff;color:#000;padding:26px 24px 60px;border-radius:4px;font-size:clamp(1rem,1.7vw,1.35rem);overflow-x:auto;box-shadow:0 0 0 1px var(--lijn)}.of kbd{border:0;padding:0;background:none;font-size:1em}.of i{display:inline-block;width:.6em;height:1.1em;background:#000;vertical-align:-.2em;margin-left:2px}.of figcaption{font-size:.98rem;color:var(--zacht);margin-top:8px}
+details{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--lijn);border-bottom:1px solid var(--lijn);padding:18px 0;max-width:60rem}summary{cursor:pointer;font-weight:600}details p{margin-top:14px}.code{background:var(--plaat);padding:16px 18px;border-radius:8px;overflow-x:auto;margin:14px 0 0}details code{overflow-wrap:anywhere}
+/* limits */
+.eerlijk{padding:clamp(80px,11vw,150px) var(--rand) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:30px 6vw}.eerlijk ul{margin:0;padding:0;list-style:none}.eerlijk li{padding:16px 0;border-top:1px solid var(--lijn)}.eerlijk li:last-child{border-bottom:1px solid var(--lijn)}
+/* about */
+.over{padding:clamp(80px,11vw,160px) var(--rand);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 6vw;align-items:start}
+.brief{display:grid;gap:18px;max-width:36rem}.brief h2{margin-bottom:8px}.af{font-weight:650}
+.over figure{margin:0}.over figure img{width:100%;height:auto;display:block;border-radius:6px}.over figure:not(.tweede,.plank){max-width:620px;justify-self:end}.plank{grid-column:1/-1}.hulp{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:14px 4vw;align-items:start;scroll-margin-top:90px}.hulp h2{font-size:clamp(1.5rem,2.2vw,2.2rem)}.hulp p{max-width:40rem;margin:0}.wat{margin-top:22px;max-width:40rem}.wat ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:12px}.plank div{display:grid;grid-template-columns:1.93fr 1fr;gap:clamp(8px,1.1vw,16px)}.plank .groot{grid-row:1/3}.over .plank img{height:100%;object-fit:cover}.over .tweede{margin-top:clamp(20px,4vw,60px)}.over figcaption{margin-top:10px;font-size:.98rem;color:var(--zacht)}
+.ai{display:grid;gap:18px;align-self:center;max-width:36rem}.ai h2{font-size:clamp(1.5rem,2.2vw,2.2rem)}
+/* the versions, on a page of their own */
+.nieuws{padding:clamp(56px,8vw,120px) var(--rand) clamp(70px,9vw,130px)}.nieuws .intro{max-width:38rem}.balk [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}.nieuws .kop{margin-bottom:clamp(40px,6vw,84px)}
+.versie{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:22px 6vw;padding:clamp(34px,4vw,56px) 0 clamp(44px,5.4vw,80px);border-top:1px solid var(--lijn);scroll-margin-top:48px}
+.nummer{display:grid;gap:12px;justify-items:start;align-self:start;position:sticky;top:84px}.nummer h2{font-size:clamp(2.4rem,4.6vw,4.4rem);line-height:1;font-variant-numeric:tabular-nums}.nummer h2 a{color:inherit;text-decoration:none}.nummer h2 a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.12em}.nummer .knop{margin-top:10px}
+.nota{display:grid;gap:14px;max-width:44rem}.nota h3{margin-top:20px}.nota>:first-child{margin-top:4px}.nota ul{margin:0;padding:0 0 0 1.15em;display:grid;gap:10px}.nota li::marker{color:var(--metaal)}.nota code{overflow-wrap:anywhere}
+.alles{padding-top:28px;border-top:1px solid var(--lijn)}
+/* the guide */
+.boek{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:40px 5vw;border-top:1px solid var(--lijn);padding-top:clamp(34px,4vw,56px)}
+.hoofdstukken{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 100px);overflow-y:auto;font-size:1rem}.hoofdstukken details{margin:0;border:0;padding:0}.hoofdstukken summary{display:none}.hoofdstukken p{font-weight:650;margin:22px 0 6px}.hoofdstukken p:first-of-type{margin-top:0}
+.hoofdstukken ol{list-style:none;margin:0;padding:0}.hoofdstukken li a{display:block;padding:5px 0;color:var(--inkt);text-decoration:none}.hoofdstukken li a:hover{text-decoration:underline}
+.gidstekst{max-width:44rem;min-width:0}.gidstekst section{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding-bottom:clamp(44px,5vw,72px);scroll-margin-top:76px}.gidstekst h2{font-size:clamp(1.5rem,2.2vw,2.2rem);margin-bottom:4px}.gidstekst h2 a{color:inherit;text-decoration:none}.gidstekst h2 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}
+.gidstekst h3{margin-top:16px;scroll-margin-top:76px}.gidstekst ul,.gidstekst ol{margin:0;padding:0 0 0 1.35em;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.gidstekst li::marker{color:var(--zacht);font-variant-numeric:tabular-nums}.gidstekst li>*+*{margin-top:10px}.gidstekst p code,.gidstekst td code{overflow-wrap:anywhere}
+.gidstekst .code{margin:0;overflow-x:auto}.gidstekst li .code{margin:10px 0}.tabel{overflow-x:auto}.tabel table{border-collapse:collapse;width:100%;font-size:1.05rem}.tabel th,.tabel td{text-align:left;vertical-align:top;padding:9px 18px 9px 0;border-bottom:1px solid var(--lijn)}.tabel th{font-weight:650}.tabel td:first-child{white-space:nowrap}
+/* end */
+footer{background:#0B0C0E;color:#ECEEF0;--link:#ECEEF0;--zacht:#A9AEB6}
+.slot{min-height:min(74svh,680px);padding:clamp(60px,8vw,120px) var(--rand);display:grid;gap:28px;align-content:start;justify-items:start;background:url(img/slot-dark.webp) center/cover}
+.slot p:first-child{font:400 clamp(1.9rem,4vw,4rem)/1.05 "Special Gothic Expanded",sans-serif;letter-spacing:-.022em;max-width:13em;text-wrap:balance}
+[data-look=light] .slot{background-image:url(img/slot-light.webp);color:#15161A}
+.onder{padding:44px var(--rand) 60px;display:grid;gap:18px;font-size:.98rem;color:var(--zacht)}.onder p{max-width:62rem}.onder ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:10px 30px;font-size:1.125rem}
+/* somebody else's desk: the photo runs off the left edge */
+.anderen{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);background:var(--plaat);align-items:stretch}.anderen img{width:100%;height:100%;object-fit:cover;display:block;filter:var(--foto)}
+.anderen .kop{padding:clamp(40px,5vw,84px) var(--rand) clamp(40px,5vw,84px) clamp(28px,4vw,64px);align-content:center;gap:20px}.anderen blockquote{margin:0;font-size:1.3rem;line-height:1.35;font-weight:650;text-wrap:balance}
+@media (max-width:1100px){.anderen{grid-template-columns:1fr}.anderen img{height:auto}.anderen .kop{padding:36px var(--rand) 56px}}
+/* Japanese: the letters of the system itself (ours have none), no narrowing, and lines that break between phrases */
+:lang(ja){line-break:strict}html:lang(ja) body{font-family:"Special Gothic","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.75}
+html:lang(ja) :is(h1,h2){font-family:"Special Gothic Expanded","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;font-weight:700;letter-spacing:0;line-height:1.35;word-break:auto-phrase}html:lang(ja) .zin{font-weight:700}html:lang(ja) h1{font-size:clamp(2rem,3.5vw,3.5rem);line-height:1.3}
+@media (max-width:860px){
+ body{font-size:1.0625rem}.balk{gap:12px;height:52px}.rechts{gap:0}.menu{display:grid}.menu[aria-expanded=true]{background:color-mix(in srgb,var(--inkt) 10%,transparent)}.balk nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--balk);padding:6px var(--rand) 18px;box-shadow:0 14px 22px -14px rgba(0,0,0,.45)}.balk nav.open{display:grid;gap:0}.balk nav a{font-size:1.25rem;font-weight:600;padding:11px 0}
+ .kast{display:block;padding-left:0}.toneel{top:52px;height:calc(44svh + 30px);z-index:2;background:var(--grond);transition:background-color .9s;pointer-events:none;-webkit-mask:linear-gradient(#000 calc(100% - 30px),transparent);mask:linear-gradient(#000 calc(100% - 30px),transparent)}
+ .verhaal article{padding:12px var(--rand) 12vh;min-height:62svh;justify-content:flex-start;max-width:none}.opening h1{margin-right:0}.intro{font-size:1.16rem}.staal{flex:0 1 40px;min-width:0;height:56px}.staal[aria-pressed=true]{transform:none;box-shadow:inset 0 0 0 3px var(--inkt),inset 0 0 0 5px var(--grond)}
+ .bureau{padding-left:0;padding-right:0}.bureau .kop{padding:0 var(--rand)}.scherm{max-width:none}.beeld{border-radius:0;aspect-ratio:4/3}.beeld img{object-position:0 0}#beeld img[data-s=terminal]{object-position:center}.dok{border-radius:0;width:100%;flex-wrap:wrap;align-items:flex-start;gap:4px 0;margin-top:0;padding:10px 8px}.dok button{flex:0 0 20%;padding:4px 0 9px;font-size:.78rem;line-height:1.2}.uitleg{text-align:left;padding:0 var(--rand)}
+ .film{grid-template-columns:1fr;gap:22px}.film video{grid-area:auto}.film .telefoon{grid-column:auto}
+ .keuze{grid-template-columns:1fr}.keuze .binnen{padding-bottom:20px}.duo{min-height:0;height:88vw;max-height:520px}.duo[hidden]{display:none}.duo img{height:88%}#duo1{left:-3%}#duo2{height:70%;right:-2%}.uitslag{min-height:11em}
+ .versie{grid-template-columns:1fr}.nummer{position:static}
+ .boek{grid-template-columns:minmax(0,1fr)}.hoofdstukken{position:static;max-height:none;overflow:visible}.hoofdstukken summary{display:list-item;padding:6px 0;font-size:1.15rem}.hoofdstukken details[open] summary{margin-bottom:14px}.hoofdstukken li a{padding:9px 0}.tabel td:first-child{white-space:normal}
+ .stappen{display:grid;grid-template-columns:1fr}.stappen li,.stappen li:nth-child(odd){grid-column:1}.eerlijk,.over{grid-template-columns:1fr}
+ .over figure:not(.tweede,.plank){max-width:none}.plank div{grid-template-columns:1fr}.plank .groot{grid-row:auto}.hulp{grid-template-columns:1fr}
+}
+/* a tablet held upright: a bigger Mac, less empty space under the short texts, the dock in one row */
+@media (min-width:600px) and (max-width:860px) and (orientation:portrait){
+ .toneel{height:calc(56svh + 30px)}.verhaal article{min-height:44svh;padding-bottom:8vh}
+}
+@media (min-width:740px) and (max-width:860px){.dok{flex-wrap:nowrap;padding:12px var(--rand)}.dok button{flex:1 1 0;min-width:0;hyphens:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+@media (max-width:359px){.merk span{display:none}}
+@media print{.toneel{position:static}.balk{position:static}}
